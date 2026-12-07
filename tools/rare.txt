@@ -1,0 +1,10 @@
+dəniz:okeanşünas dənizkənarı sahilboyu
+kitab:kitabça kitabxanaçı kitabsevər
+məktəb:məktəbyaşlı dərsxana məktəbli
+meşə:meşəlik meşəbəyi ağaclıq
+yağış:yağışlıq yağmurlu çiskin
+at:atçılıq ilxıçı yəhərli
+dağ:dağlıq dağətəyi zirvə
+çörək:çörəkxana xəmirli kündə
+həkim:cərrah pediatr stomatoloq
+musiqi:bəstə ifaçılıq tarzən

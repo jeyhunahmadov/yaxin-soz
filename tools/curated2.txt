@@ -1,0 +1,20 @@
+oğul: ata ana qız övlad nəvə uşaq oğlan qardaş bacı valideyn ailə nənə baba əmi dayı yetim ögey kürəkən gəlin qayınana varis nəsil körpə əkiz atalıq evlənmək toy
+qız: oğlan qadın uşaq ana ata oğul bacı övlad gəlin gənc qızcığaz yeniyetmə nənə ailə kişi xanım körpə nişanlı toy gözəl məktəbli sevgili ər arvad valideyn
+uşaq: körpə oğlan qız ana ata valideyn bağça məktəb oyuncaq oyun ailə şagird yeniyetmə südəmər beşik laylay dayə tərbiyə müəllim oyunçaq şirniyyat uşaqlıq nağıl
+ailə: ana ata uşaq övlad valideyn ər arvad nənə baba qardaş bacı qohum ev nikah toy qonşu oğul qız nəsil evlilik boşanma yuva məişət nənə dayı əmi bibi xala
+həyət: ev bağ qapı darvaza hasar eyvan otaq bina pilləkən ağac çiçək küçə qonşu it toyuq quyu tövlə dam divar məhəllə qaraj meşə bostan
+qapı: pəncərə açar qıfıl kilid divar otaq ev dəhliz darvaza zəng döymək açmaq bağlamaq həyət eyvan pilləkən mənzil bina menteşə taxta dəmir giriş çıxış künc
+pəncərə: qapı şüşə pərdə divar otaq ev eyvan balkon işıq baxmaq küləklik güzgü çərçivə tavan dəhliz künc mənzil bina qaranlıq günəş yağış
+otaq: ev mənzil yataq divar qapı pəncərə tavan döşəmə mebel çarpayı stol stul şkaf xalça işıq pərdə zal mətbəx hamam dəhliz mərtəbə bina kirayə otel
+mətbəx: yemək aşpaz soba soyuducu qab qazan tava boşqab bıçaq qaşıq çəngəl stəkan stol süfrə ocaq plitə kafel bişirmək doğramaq mətbəxxana evdar ev ədviyyat duz şorba plov
+saat: dəqiqə saniyə vaxt zaman gün gecə səhər axşam əqrəb zəng dəqiqəlik təqvim saatlıq tarix an əsr həftə ay il növbə yubanmaq tələsmək gec tez
+süd: inək qatıq pendir kəsmik yağ qaymaq ayran qəhvə çay şirə uşaq ana körpə içmək ağ südlü kefir yoqurt dondurma şokolad bal şəkər buzov keçi camış qoyun
+yumurta: toyuq cücə quş yuva ördək qaz kürü süd omlet qaynatmaq qızartmaq ağ sarı qabıq xoruz yumurtlamaq pendir çörək səhər səhərlik mayonez plov xəmir
+alma: armud meyvə heyva nar şaftalı ərik gilas üzüm gavalı albalı portağal limon banan ağac bağ mürəbbə kompot şirə qırmızı yaşıl şirin turş yemək əncir
+qoyun: quzu qoç keçi inək çoban sürü yun ət kabab ağıl otlaq heyvan dəvə at eşşək it süd pendir kəsmək qurban qurban bayramı ot dağ yaylaq
+inək: süd buzov öküz mal camış qoyun keçi tövlə ot naxır naxırçı pendir qatıq yağ qaymaq kənd heyvan buynuz ət sağmaq dana otlaq çoban
+quş: qanad lələk yuva yumurta dimdik uçmaq göy ağac sərçə göyərçin qartal leylək bülbül qarğa ördək toyuq cücə qəfəs xoruz oxumaq ötmək səma heyvan
+çiçək: gül lalə bənövşə qızılgül nərgiz qərənfil yasəmən ləçək yarpaq bağ bahar ətir arı kəpənək bağça dəstə toxum qönçə yaz rəng gözəl vaza hədiyyə
+göl: su dəniz çay nohur balıq şəlalə sahil bulaq göllük ördək qamış çimərlik qayıq balıqçı dərya hovuz bataqlıq körpü mənzərə dağ meşə sakit
+hava: iqlim külək yağış qar bulud günəş soyuq isti temperatur proqnoz səma tufan çovğun şaxta duman nəfəs oksigen atmosfer hava limanı mövsüm yaz payız qış yay
+gün: günəş işıq səhər axşam gecə günorta saat həftə ay il vaxt bu gün sabah dünən bayram tətil səma istilik gündüz tarix

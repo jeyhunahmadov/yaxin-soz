@@ -1,0 +1,40 @@
+rəsm:rəssam rəssamlıq tablo boya fırça sərgi portret
+sərgi:rəssam rəsm muzey qalereya eksponat tablo
+şəkil:rəssam rəsm foto
+muzey:rəssam sərgi eksponat tarix rəsm
+boya:rəssam fırça rəng rəsm
+musiqi:musiqiçi mahnı bəstəkar not konsert alət
+müəllim:məktəb şagird dərs sinif müəllimlik
+həkim:xəstə xəstəxana dərman müalicə tibb
+dəniz:gəmi sahil balıq dalğa dənizçi su
+kitab:oxumaq kitabxana yazıçı səhifə roman
+şeir:şair misra poeziya qafiyə
+idman:idmançı məşqçi yarış futbol stadion
+çörək:çörəkçi un buğda xəmir təndir
+dəmir:dəmirçi metal polad zindan çəkic
+balıq:balıqçı tor göl dəniz qarmaq
+futbol:futbolçu top qapıçı stadion komanda
+at:süvari yəhər nal minmək atlı ilxı
+ev:otaq mənzil bina ailə qapı dam
+maşın:sürücü avtomobil təkər yol mühərrik benzin
+təyyarə:pilot uçmaq aeroport qanad uçuş
+süd:inək pendir qatıq yağ ağ
+arı:bal pətək arıçı çiçək
+paltar:dərzi geyim köynək tikmək parça
+saç:bərbər daraq qayçı keçəl baş
+toy:gəlin bəy musiqi rəqs nikah
+qış:qar şaxta soyuq buz
+yağış:bulud çətir su islanmaq
+meşə:ağac meşəçi heyvan kol
+pul:bank qazanc maaş manat pulqabı
+yuxu:yatmaq yataq gecə röya yastıq
+ürək:qan damar döyünmək kardioloq sevgi
+göz:görmək eynək baxmaq kirpik
+polis:cinayət oğru qanun həbs
+dərzi:iynə sap parça tikmək paltar
+çoban:qoyun sürü otlaq it
+kəndli:kənd tarla əkin fermer
+ədalət:hakim məhkəmə qanun haqq
+xəritə:coğrafiya ölkə atlas yol
+ulduz:səma gecə ay planet
+elm:alim tədqiqat bilik kəşf

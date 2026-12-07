@@ -1,0 +1,24 @@
+dost: yoldaş rəfiq sirdaş dostluq qardaş sədaqət etibar mehriban qonşu qonaq tanış sevgili səmimi vəfalı düşmən xəyanət kömək söhbət gülmək hədiyyə
+qonşu: həyət məhəllə qapı divar ev dost qohum qonaq mehriban kənd bina mənzil sakin tanış küçə hasar salam ətraf yaxın qardaş ölkə sərhəd
+qonaq: dəvət süfrə ziyafət qonaqpərvər hədiyyə çay yemək nahar ev dost qohum bayram toy salam qapı otaq stol təbrik şənlik gəlmək getmək
+şəhər: kənd rayon paytaxt küçə məhəllə meydan bulvar park bina mağaza metro avtobus əhali mərkəz bazar muzey teatr bələdiyyə qəsəbə ölkə Bakı xəritə
+kənd: şəhər rayon əkin bağ tarla fermer inək qoyun traktor bostan çoban qəsəbə yol evlər məhəllə kəndli yaşayış meşə dağ çay təbiət
+yol: küçə körpü avtomobil maşın asfalt magistral səki qatar avtobus sürücü marşrut səyahət məsafə dayanacaq keçid tunel cığır karvan istiqamət xəritə nişan işıqfor
+körpü: çay yol keçid tunel arx dərə üzərindən küçə maşın qatar kanat dəmir beton asma magistral su göl liman gəmi
+avtobus: sərnişin dayanacaq sürücü marşrut bilet yol taksi tramvay metro qatar maşın şəhər nəqliyyat mikroavtobus təyyarə stansiya növbə
+sevinc: fərəh şadlıq xoşbəxtlik təbəssüm gülüş kədər xoşbəxt şən sevmək qürur həyəcan bayram hədiyyə toy gülmək ağlamaq təəccüb sevgi ümid
+qorxu: vahimə dəhşət təlaş həyəcan qorxmaq qorxaq cəsarət qaranlıq kabus narahatlıq təşviş əsmək qışqırmaq qaçmaq təhlükə kədər qəzəb ürək
+kədər: qəm qüssə hüzn ağlamaq göz yaş matəm sevinc həsrət nisgil ayrılıq tənhalıq ağrı ürək yas qəmli kədərli itki
+dil: söz ağız dodaq diş nitq ləhcə lüğət əlifba qrammatika danışmaq tərcümə hərf cümlə dialekt dilçi ana dili xarici yazı oxumaq danışıq damaq dad
+göz: baxmaq görmək bəbək kirpik qaş yaş ağlamaq eynək üz burun qulaq ağız işıq rəng mavi qara yaşıl nəzər baxış yuxu həkim
+ağız: dodaq diş dil burun boğaz yemək danışmaq udmaq tüpürcək damaq üz çənə yanaq qulaq göz içmək öpmək səs
+əl: barmaq qol ovuc yumruq bilək dırnaq əlcək tutmaq vermək almaq yazmaq salam çiyin dirsək ayaq bədən göz əlçatan saymaq
+ayaq: daban topuq barmaq diz bud ayaqqabı corab addım getmək qaçmaq yeriş yol əl bədən çəkmə paltar yeriməyə pəncə
+diş: ağız dodaq dil dişçi diş fırçası xəmir xəstəlik ağrı ağ çeynəmək dişləmək çənə gülüş həkim dərman sümük kariyes
+saç: baş bığ saqqal darak daramaq qayçı bərbər tük rəng sarı qara şampun hörük uzun qısa qaş kirpik fen üz
+qan: damar ürək qırmızı yara qanaxma vitamin həkim analiz bədən donor xəstəlik təzyiq nəbz ət sümük xəstə
+beyin: baş ağıl düşüncə fikir yaddaş zəka əsəb sinir kəllə neyron idrak düşünmək öyrənmək ürək bədən orqan həkim
+gecə: gündüz axşam səhər qaranlıq ay ulduz yuxu yatmaq yataq səma sükut kabus işıq lampa isti soyuq saat yarısı gözləmək
+səhər: gecə axşam gündüz sübh günəş oyanmaq yuxu səhər yeməyi çay nahar saat gün tez erkən həftə şeh soyuq
+yaz: payız qış yay bahar çiçək novruz yağış günəş isti yarpaq ağac torpaq əkin fəsil mart aprel may quş təbiət səməni
+payız: yaz qış yay yarpaq sarı yağış külək soyuq xəzan fəsil sentyabr oktyabr noyabr ağac meyvə üzüm məktəb

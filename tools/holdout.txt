@@ -1,0 +1,20 @@
+çay:stəkan samovar şəkər dəm
+saat:vaxt əqrəb dəqiqə
+bazar:satıcı alıcı qiymət mağaza
+nağıl:div pəri əfsanə
+güzgü:şüşə baxmaq əks
+açar:qapı qıfıl kilid
+yol:küçə maşın körpü piyada
+od:alov tüstü yanğın kül
+qapı:qıfıl açar pəncərə
+körpü:çay yol keçid
+ağac:yarpaq budaq meşə kök
+nənə:baba nəvə qocalıq
+şəhər:küçə bina paytaxt kənd
+dost:yoldaş sədaqət rəfiq
+yemək:aşpaz süfrə restoran
+bulud:yağış göy səma
+dəvə:səhra karvan qum
+zəfər:qələbə döyüş bayraq
+kəpənək:çiçək qanad qurd
+imtahan:qiymət tələbə sual

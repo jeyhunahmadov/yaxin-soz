@@ -1,0 +1,23 @@
+dəniz:su
+çay:su
+göl:su
+yağış:su
+içki:su
+balıq:su
+zaman:il ay
+ailə:ev ər
+alov:od
+meşə:ot ov
+pişik:it ev
+süvari:at
+iş:əl
+bədən:əl üz ət
+çörək:un
+rəng:ağ
+yemək:aş ət un
+soyuq:ay
+say:on üç
+körpü:su
+bulaq:su
+ocaq:od
+paltar:ip

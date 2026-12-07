@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="az"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover,interactive-widget=resizes-content"><title>Yaxın Söz</title>
+<meta name="description" content="Gizli sözü mənaca yaxınlığa görə tap. Hər gün yeni söz, canlı otaq və dostlarla yarış."><meta property="og:type" content="website"><meta property="og:url" content="https://sozu-tap.netlify.app/"><meta property="og:title" content="Yaxın Söz — gizli sözü tap"><meta property="og:description" content="Gizli sözü mənaca yaxınlığa görə tap. Hər gün yeni söz, canlı otaq və dostlarla yarış."><meta property="og:image" content="https://sozu-tap.netlify.app/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="az_AZ"><meta name="twitter:card" content="summary_large_image">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon-180.png"><link rel="icon" href="icon-192.png">
+<meta name="theme-color" content="#090a17"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black"><meta name="apple-mobile-web-app-title" content="Yaxın Söz">
+<style>
+:root{--bg:#0b0d1a;--card:#151832;--soft:#1d2142;--line:#2b3060;--mu:#9a9fc7;--gold:#f6c65b;--red:#ff6b81;--blue:#4cb8ff}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{font:16px system-ui,-apple-system,Segoe UI,Roboto,sans-serif;color:#f2f3ff;background:radial-gradient(900px 480px at 50% -180px,#2c2370,transparent),var(--bg);min-height:100vh}
+h1{font-size:28px;background:linear-gradient(90deg,#fff,var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+h2{font-size:18px;margin-bottom:10px}h3{font-size:15px;margin-bottom:6px}
+button,input{font:inherit;font-size:16px;color:#f2f3ff;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:0 14px;min-height:48px;touch-action:manipulation}
+input{background:#0f1126;width:100%;min-width:0}input:focus{outline:2px solid #7c6cff;border-color:transparent}
+button{cursor:pointer;font-weight:600}button:active{transform:scale(.97)}button:disabled,input:disabled{opacity:.45}
+button.pri{background:linear-gradient(135deg,#7c6cff,#a95cff);border:0;font-weight:700}
+button.ghost{background:transparent}
+button.danger{background:transparent;color:var(--red);border-color:#6b2b45}
+button.small{min-height:36px;font-size:14px;padding:0 12px}
+header{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.sub{color:var(--mu);font-size:13px}
+main{width:100%;padding:14px 14px 20px}
+nav button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-size:12px;color:var(--mu);background:transparent;border:0;min-height:52px;padding:4px;flex:1;min-width:0}
+nav button i{font-style:normal;font-size:19px;line-height:1.1}
+nav button.on{color:var(--gold);background:var(--soft)}
+#view{margin-top:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px;margin-bottom:12px}
+.mu{color:var(--mu);font-size:14px;line-height:1.5}
+.center{text-align:center}
+.stack{display:flex;flex-direction:column;gap:10px}
+.label{color:var(--mu);font-size:13px;margin-bottom:-4px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.seg{display:flex;gap:4px;background:#0f1126;border:1px solid var(--line);border-radius:14px;padding:4px}
+.seg button{flex:1;min-height:40px;padding:0 4px;font-size:14px;border:0;background:transparent;color:var(--mu)}
+.seg button.on{background:#6a58e8;color:#fff}
+.meta{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:8px 0;text-align:center;color:var(--mu);font-size:12px}
+.meta div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px}.meta b{display:block;color:#fff;font-size:20px}
+form.g{display:flex;gap:8px}form.g input{flex:1;height:52px;font-size:18px;font-weight:600}form.g button{height:52px;flex:none}
+#bar{position:sticky;top:0;z-index:5;background:var(--bg);margin:0 -14px;padding:8px 14px 0}
+#msg{min-height:22px;padding:2px 0;text-align:center;color:var(--gold);font-size:14px}
+.tools{display:flex;gap:8px;margin-bottom:12px}.tools button{flex:1;font-size:15px}
+.row{position:relative;display:flex;align-items:center;justify-content:space-between;gap:8px;min-height:46px;padding:8px 14px;margin-bottom:6px;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;font-weight:600;width:100%;text-align:left}
+/* söz kartı: rəngli kənar, temperatur adı, sıra nişanı və alt xətt */
+.row.heat{min-height:56px;padding:8px 10px 11px 18px;border-radius:6px 18px 18px 6px;background:linear-gradient(100deg,color-mix(in srgb,var(--c) 15%,var(--card)),var(--card) 62%)}
+.row.heat::before{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--c)}
+.row.heat .wd{min-width:0;overflow-wrap:anywhere;font-size:17px}.row.heat small{display:block;font-size:11px;font-weight:700;letter-spacing:.4px;color:var(--c);margin-top:1px}
+.row.heat small em{font-style:normal;letter-spacing:0}
+.row.heat .rk{flex:none;min-width:58px;text-align:center;padding:5px 10px;border-radius:999px;border:1.5px solid var(--c);color:#fff;font-size:15px;font-variant-numeric:tabular-nums;background:#0f1126}
+.row.heat i{position:absolute;left:5px;bottom:0;height:3px;width:var(--p);background:var(--c);border-radius:0 3px 3px 0}
+.row.last{border:2px solid #fff;margin-bottom:12px}.row.heat.last{animation:pop .35s ease-out}@keyframes pop{from{transform:scale(.96);opacity:.4}}
+@media(prefers-reduced-motion:reduce){.row.heat.last,.spin{animation:none}}
+.row u{text-decoration:none;background:var(--gold);color:#1b1400;border-radius:20px;padding:1px 8px;font-size:12px;margin-left:6px}
+button.link{background:none;border:0;padding:0;min-height:0;color:var(--gold);text-decoration:underline;font-size:inherit;font-weight:600}
+#legal{position:fixed;inset:0;z-index:60;background:#000c;display:flex;align-items:center;justify-content:center;padding:14px}
+#legal .card{max-width:520px;width:100%;margin:0;max-height:88vh;display:flex;flex-direction:column;gap:10px}
+#legal .body{overflow:auto;overscroll-behavior:contain}#legal h3{margin:14px 0 6px;color:var(--gold)}#legal a{color:var(--blue)}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}.grid div{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:10px;text-align:center;font-size:12px;color:var(--mu)}.grid b{display:block;font-size:22px;color:#fff}
+.ex{display:flex;justify-content:space-between;gap:8px;padding:9px 12px;border-radius:10px;margin-bottom:6px;font-weight:600;background:#0f1126}
+.big{font-size:30px;font-weight:800;color:var(--gold);text-align:center}
+details summary{cursor:pointer;font-weight:700;min-height:28px}details[open] summary{margin-bottom:10px}
+ul,ol{margin-left:18px}li{margin-bottom:6px;color:#cfd2f5;font-size:14px;line-height:1.5}
+
+/* yarış */
+.choice{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:14px 16px;min-height:76px;background:var(--card);margin-bottom:10px;border-radius:16px}
+.choice i{font-style:normal;font-size:28px}.choice span{display:block;color:var(--mu);font-size:13px;font-weight:400;margin-top:2px}.choice b{font-size:17px}
+.mhead{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.score{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.team{background:var(--card);border:2px solid var(--line);border-radius:14px;padding:8px 10px;min-width:0}
+.team.t0{--tc:var(--red)}.team.t1{--tc:var(--blue)}.team.t2{--tc:#4ee29a}.team.t3{--tc:var(--gold)}
+.clocks{display:flex;gap:10px;align-items:center;white-space:nowrap;font-variant-numeric:tabular-nums}.clocks b{color:var(--gold)}.clocks b.low{color:#ff6b81}.turn>span:first-child{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nw{white-space:nowrap}#who .ex{margin-top:6px}
+.team.gone{opacity:.4}.score.n3{grid-template-columns:repeat(3,1fr);gap:6px}.score.n3 .team{padding:6px 8px;text-align:center}.score.n3 .team small{font-size:11px;display:block}
+.score.live.n3 .team small{display:none}.score.live.n4 .team{display:flex;align-items:center;justify-content:space-between;gap:8px}.score.live.n4 .team h3{flex:1;min-width:0}.score.live.n4 .team small{display:none}.score.live.n4 .team .pts{font-size:22px}
+.secret{border:2px solid var(--gold);background:linear-gradient(180deg,#2a2440,var(--card))}.secret h2{margin-bottom:6px}.word{font-size:clamp(32px,11vw,52px);font-weight:900;color:var(--gold);line-height:1.2;margin:4px 0 8px;overflow-wrap:anywhere}
+.avatar{width:64px;height:64px;border-radius:50%;background:linear-gradient(135deg,#7c6cff,#a95cff);display:flex;align-items:center;justify-content:center;font-size:28px;font-weight:800;margin:0 auto 10px}
+.check{display:flex;align-items:center;gap:8px}.check input{width:20px;height:20px;min-height:20px}
+.side-team .team+.team{margin-top:10px}
+.team.act{border-color:var(--tc);box-shadow:0 0 18px -6px var(--tc)}
+.team header{align-items:baseline}.team h3{color:var(--tc);margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.team .pts{font-size:26px;font-weight:800}
+.team small{color:var(--mu);font-size:12px}
+.team p{display:flex;justify-content:space-between;gap:6px;font-size:13px;padding:2px 6px;border-radius:6px;color:#cfd2f5}
+.team p span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.team p.now{background:var(--tc);color:#12040a;font-weight:700}
+.turn{display:flex;justify-content:space-between;gap:8px;align-items:center;border-radius:12px;padding:8px 12px;margin-bottom:8px;background:var(--soft);border-left:5px solid}
+#tm{white-space:nowrap;font-weight:800;font-size:18px}
+.code{font-size:40px;font-weight:800;letter-spacing:6px;color:var(--gold);margin:4px 0 12px;overflow-wrap:anywhere}
+.champ{border-color:var(--gold)}
+.side-team{display:none}
+
+.spin{font-size:44px;animation:sw 1.6s ease-in-out infinite;display:inline-block}@keyframes sw{50%{transform:translateX(14px) rotate(12deg)}}
+.acts{display:flex;gap:6px;margin-top:8px}.acts button{flex:1;min-width:0;min-height:46px;padding:0 4px;font-size:14px;white-space:nowrap}
+.acts button.hintbtn{border-color:#8a6d25;color:var(--gold)}.acts button.danger{background:#2a1424}
+/* XP və səviyyə */
+small.lvl{display:inline-block;min-width:18px;margin-left:5px;padding:0 5px;border-radius:999px;background:linear-gradient(135deg,#f6c65b,#ff9f43);color:#1b1400;font-size:11px;font-weight:800;line-height:17px;text-align:center;vertical-align:1px}
+.xpt{display:flex;align-items:center;gap:12px;text-align:left}.xpt div{flex:1;min-width:0}.xpt div b{display:block;font-size:17px}.xpt div span{color:var(--mu);font-size:13px}
+b.lvl.big{display:grid;place-items:center;width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#f6c65b,#ff9f43);color:#1b1400;font-size:20px;flex:none}
+.xpn{font-weight:800;color:var(--gold);white-space:nowrap}.xpbar{height:10px;margin:12px 0 6px;border-radius:9px;background:#0f1126;overflow:hidden}.xpbar i{display:block;height:100%;border-radius:9px;background:linear-gradient(90deg,#7c6cff,#f6c65b)}
+.xp .mu{text-align:center}.xpgot{margin-top:8px;text-align:center;font-weight:800;color:#4ee29a}
+.top100{width:100%;margin-top:12px}
+/* uzun istifadəçi adı başlığı ekrandan çıxarmasın */
+header.top>div{min-width:0}header.top h1{white-space:nowrap}.hb #me{display:flex;align-items:center;min-width:0}#me .un{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:clamp(44px,22vw,130px)}
+@media(max-width:380px){header.top h1{font-size:22px}header.top .sub{font-size:11px}}
+@media(max-width:340px){header.top h1{font-size:19px}#me .un{max-width:48px}}
+footer{text-align:center;color:var(--mu);font-size:13px;padding:10px 14px 24px}
+
+@media(max-width:999px){
+ body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+ body.match,body.typing{padding-bottom:0}
+ body:has(#bar){background:var(--bg)}
+ body.match .score.live .team small{display:none}
+ .wrap{display:flex;flex-direction:column;max-width:520px;margin:0 auto}
+ aside{padding:0 14px;order:2}
+ nav{position:fixed;left:0;right:0;bottom:0;z-index:20;display:flex;gap:2px;background:#0f1126;border-top:1px solid var(--line);padding:6px 6px calc(6px + env(safe-area-inset-bottom))}
+ body.match nav,body.match aside,body.match footer,body.match header.top,body.quiet aside,body.quiet footer{display:none}
+body.typing header.top,body.typing nav,body.typing .meta,body.typing .tools,body.typing #last:empty,body.typing #info,body.typing aside,body.typing footer,body.typing .mhide{display:none}
+body.typing .team p,body.typing .team small{display:none}
+/* klaviatura açıq olanda siyahıda ən azı 4–5 söz görünsün */
+body.typing main{padding:6px 10px 8px}body.typing #view{margin-top:0}
+body.typing #bar{margin:0 -10px;padding:4px 10px 2px}
+body.typing form.g input,body.typing form.g button{height:44px;min-height:44px}
+body.typing .acts{margin-top:4px}body.typing .acts button{min-height:32px;font-size:12px}
+body.typing #msg{min-height:0;font-size:13px;line-height:1.3}body.typing #msg:empty{display:none}
+body.typing .therm{margin:4px 0 2px}
+body.typing .row.heat{min-height:36px;padding:3px 8px 5px 14px;margin-bottom:3px;border-radius:5px 12px 12px 5px}
+body.typing .row.heat .wd{font-size:15px;display:flex;align-items:baseline;gap:8px}body.typing .row.heat small{margin:0;font-size:10px}
+body.typing .row.heat .rk{font-size:13px;padding:2px 8px;min-width:50px}
+body.typing .row.heat.last{margin-bottom:5px}
+body.typing .score{margin-bottom:4px}body.typing .turn{padding:4px 10px;margin-bottom:4px}body.typing .team{padding:4px 8px}body.typing .team .pts{font-size:18px}body.typing #tm{font-size:15px}
+}
+@media(min-width:1000px){
+ .wrap{display:grid;grid-template-columns:minmax(230px,300px) minmax(440px,600px) minmax(230px,300px);gap:24px;justify-content:center;align-items:start;max-width:1260px;margin:0 auto;padding:0 20px}
+ main{padding:26px 0}
+ aside{grid-row:1;padding-top:26px;position:sticky;top:0}aside.l{grid-column:1}main{grid-column:2;grid-row:1}aside.r{grid-column:3}
+ h1{font-size:38px}.sub{font-size:15px}
+ nav{display:flex;gap:4px;margin-top:18px;background:#0f1126;border:1px solid var(--line);border-radius:16px;padding:4px}
+ nav button{flex-direction:row;gap:7px;font-size:14px;min-height:44px}nav button i{font-size:16px}
+ #bar{position:static;margin:0;padding:8px 0 0;background:none}
+}
+@media(min-width:700px){
+ body.match{padding-bottom:0}
+ body.match .wrap{display:grid;grid-template-columns:minmax(165px,300px) minmax(340px,600px) minmax(165px,300px);gap:clamp(10px,2vw,24px);justify-content:center;align-items:start;max-width:1260px;margin:0 auto;padding:0 clamp(8px,1.5vw,20px)}
+ body.match main{grid-column:2;grid-row:1;padding:14px 0;min-width:0}
+ body.match aside{display:block!important;grid-row:1;padding:14px 0 0;position:sticky;top:0;min-width:0}
+ body.match aside.l{grid-column:1}body.match aside.r{grid-column:3}
+ body.match nav,body.match header.top,body.match footer,body.match aside .info{display:none}
+ body.match #view{margin-top:0}
+ body.match #bar{position:static;margin:0;padding:8px 0 0;background:none}
+ body.match .score{display:none}
+ body.match .side-team{display:block}
+ body.match .mhide{display:revert}body.match .mhead{display:flex}body.match .tools{display:flex}
+ .side-team .team{padding:clamp(10px,1.6vw,18px)}.side-team h3{font-size:clamp(16px,1.8vw,20px)}.side-team .pts{font-size:clamp(38px,4.6vw,56px);line-height:1.1}
+ body.match .side-team .team p{display:flex;font-size:clamp(13px,1.4vw,16px);padding:7px 8px;margin-top:4px}body.match .side-team .team small{display:inline}
+}
+.hb{display:flex;gap:6px;flex:none;align-items:center}button.fsb{min-width:40px;padding:0 8px;font-size:20px;line-height:1}
+.secret{position:relative}.secret h2{padding:0 40px}button.fsb.corner{position:absolute;top:8px;right:8px}
+body.standalone .fsb{display:none}
+#fshelp{position:fixed;inset:0;z-index:50;background:#000b;display:flex;align-items:center;justify-content:center;padding:20px}#fshelp .card{max-width:360px;width:100%;margin:0}#fshelp p{margin-bottom:12px}#fshelp button{width:100%}
+.seats{display:flex;gap:6px;justify-content:center;margin:10px 0}.seats i{width:18px;height:18px;border-radius:50%;border:2px solid #4a4f7a}.seats i.on{background:#4ee29a;border-color:#4ee29a}
+.row.fr{flex-wrap:wrap;gap:6px}.row.fr>span:first-child{flex:1}.row.fr .hb{width:100%;justify-content:flex-end}body.fr-new nav button[data-t=board],body.fr-new nav button[data-t=match]{position:relative}body.fr-new nav button[data-t=board]::after,body.fr-new nav button[data-t=match]::after{content:"";position:absolute;top:6px;right:22%;width:9px;height:9px;border-radius:50%;background:var(--red)}
+</style><link rel="stylesheet" href="fx.css"></head><body><div class="wrap">
+<main>
+<header class="top"><div><h1>Yaxın Söz</h1><p class="sub">Mənaca yaxınlaş, gizli sözü tap</p></div><span class="hb"><button type="button" class="fsb small ghost" aria-label="Tam ekran">⛶</button><button id="me" class="small">Daxil ol</button></span></header>
+<nav id="nav"></nav><div id="view"><div class="card">Yüklənir...</div></div>
+</main>
+<aside class="l">
+ <div class="side-team" id="sideA"></div>
+ <div class="info">
+  <div class="card"><h2>📖 Necə oynanır?</h2><ol><li>Gizli bir söz var. İstədiyin sözü yaz.</li><li>Rəqəm sənin sözünün yaxınlıq sırasıdır.</li><li>Rəqəm kiçildikcə yaxınlaşırsan. <b>1</b> — tapdın!</li></ol></div>
+  <div class="card"><h2>🌡️ Temperatur</h2><div class="ex" style="border-left:5px solid #ff5d73"><span>Qaynar</span><span>1–50</span></div><div class="ex" style="border-left:5px solid #ffb347"><span>İsti</span><span>51–300</span></div><div class="ex" style="border-left:5px solid #9d7bff"><span>Ilıq</span><span>301–1500</span></div><div class="ex" style="border-left:5px solid #4f86c6"><span>Soyuq</span><span>1500+</span></div><p class="mu">Məsələn, gizli söz “orkestr” olsa, <b>piano</b> 2-ci, <b>skripka</b> 3-cü sıradadır.</p></div>
+ </div>
+</aside>
+<aside class="r">
+ <div class="side-team" id="sideB"></div>
+ <div class="info">
+  <div class="card"><h2>⏳ Yeni sözə qalıb</h2><div class="big" id="clock">--:--:--</div></div>
+  <div class="card"><h2>🏆 Bugünün liderləri</h2><div id="side" class="mu">Yüklənir...</div></div>
+ </div>
+</aside>
+</div>
+<footer>Yaxın Söz · Azərbaycanca söz oyunu · <button type="button" class="link" data-legal="privacy">Məxfilik və mənbələr</button></footer>
+<script src="fx.js"></script><script src="full.js"></script><script src="engine.js"></script><script src="app.js"></script><script src="legal.js"></script><script src="race.js"></script><script src="match.js"></script><script src="friends.js"></script><script src="tiktok.js"></script></body></html>
