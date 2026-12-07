@@ -52,6 +52,9 @@ function rank(word){
  const mates=new Set();for(const g of KI.get(s)||[])for(const i of g)if(i!==s)mates.add(i);
  [...mates].sort((x,y)=>key[x]-key[y]).forEach((i,p)=>{key[i]=Math.min(key[i],1.4*p+.5+.003*Math.min(key[i],3000))});
  near.forEach((i,p)=>{if(i!==s)key[i]=1.1*p+(near.length>=40?0:.04*Math.min(key[i],200))});
+ // əl siyahısı olmayan gizli söz: başqa siyahılardan çıxan qraf qonşuları (graph.js) zəif yaxınlıq kimi önə çəkilir
+ const auto=new Set(!cur&&M.gr&&Object.prototype.hasOwnProperty.call(M.gr,word)?M.gr[word]:[]);
+ {let p=0;for(const i of auto)if(i!==s)key[i]=Math.min(key[i],.8+1.3*p++ +.04*Math.min(key[i],3000))}
  for(const w of STOP.concat((DENY[word]||'').split(' '))){const i=ix.get(w);if(i!==undefined&&i!==s&&!nearSet.has(i))key[i]=600+key[i]*.01}
 
  // söz ailəsi (rəsm – rəssam – rəssamlıq): ailədən biri yaxındırsa, qalanları da uzaq düşmür
@@ -61,7 +64,7 @@ function rank(word){
  for(const g of M.f||[]){if(g.includes(s))continue;let best=Infinity;for(const i of g)best=Math.min(best,base[i]);
   if(best>300)continue;for(const i of g)key[i]=Math.min(key[i],best*1.5+6+.002*Math.min(base[i],3000))}
  // nadir və törəmə sözlər arxaya: törəmə öz kökündən xeyli sonra, modeldə olmayan nadir söz bir az aşağı
- const keep=i=>nearSet.has(i)||mates.has(i)||own.has(i);
+ const keep=i=>nearSet.has(i)||mates.has(i)||own.has(i)||auto.has(i);
  const pre=key.slice();
  for(const i of idx){if(keep(i))continue;const b=BASE[i];
   if(b>=0&&b!==s&&W[b]!==word)key[i]=Math.max(key[i],pre[b]*3+400);
