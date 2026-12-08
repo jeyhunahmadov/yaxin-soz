@@ -1,0 +1,286 @@
+zoopark: yer heyvan canlı şəhər istirahət tamaşa uşaq yırtıcı qəfəs
+milli: xalq vətən dövlət mədəniyyət xassə tarix rəsmi ənənə
+dondurma: yeməli şirin soyuq yay uşaq süd istirahət
+idxal: ticarət maliyyə dövlət alış gömrük nəqliyyat iqtisadiyyat
+rəsmi: rəsmi dövlət sənəd xassə idarə hüquq
+ucuz: pul ticarət xassə alış maliyyə
+sirk: tamaşa səhnə heyvan uşaq şənlik oyun yer sevinc
+çəkic: alət metal taxta tikinti iş kiçik bərk
+keyfiyyət: xassə dəyər ticarət ölçü müsbət sənaye
+karyera: iş peşə uğur gələcək daş yer
+sükut: sakit gecə hiss eşidilir rahat
+sərmayə: pul maliyyə ticarət iqtisadiyyat gələcək
+bülbül: quş canlı uçur oxunur eşidilir yaz musiqi sevgi kiçik
+proqnoz: gələcək məlumat hava elm rəqəm
+xəyanət: mənfi əxlaq hiss düşmən sevgi
+düyü: dənli yeməli bişirilir mətbəx əkin ağ süfrə su
+yavaş: xassə hərəkət sakit mənfi
+baqaj: nəqliyyat səyahət əşya yer saxlama
+moda: gözəllik geyilən sənət müasir
+masaj: bədən sağlamlıq tibb istirahət rahat
+zəif: xassə mənfi güc sağlamlıq bədən
+and: hüquq söz əxlaq danışıq mərasim
+zəmi: yer əkin dənli yetişir kənd sarı yay torpaq
+əyləncə: istirahət oyun sevinc şənlik fəaliyyət
+nəzarət: idarə dövlət təhlükə müdafiə iş görmə
+şübhə: hiss fikir mənfi hüquq ağıl
+iradə: güc ağıl xassə müsbət baş
+icazə: rəsmi sənəd hüquq idarə
+rekord: idman uğur yarış rəqəm
+statistika: rəqəm elm məlumat riyaziyyat tədqiqat
+qapaq: qab əşya mətbəx saxlama yuvarlaq kiçik
+cığır: yol təbiət dağ meşə kənd torpaq
+kompot: içki şirin meyvə süfrə mətbəx bişirilir maye
+qəfəs: heyvan quş metal saxlama bədən əşya
+torba: əşya saxlama parça kiçik
+sığorta: maliyyə pul müdafiə sənəd təhlükə gələcək
+dən: dənli əkin yeməli kiçik quş bitki
+şiş: xəstəlik tibb bədən mənfi metal mətbəx od
+dayaq: tikinti müdafiə güc taxta ailə
+lift: bina nəqliyyat texnika elektrik hərəkət
+bərəkət: müsbət din süfrə əkin güc
+yorğun: bədən yuxu istirahət mənfi iş
+nasos: texnika su alət maye sənaye
+problem: mənfi fikir sual iş
+səhv: mənfi yazı məktəb fikir
+reytinq: rəqəm yarış hörmət ölçü sıra
+roman: ədəbiyyat yazı sənət oxunur kağız sevgi
+təndir: od isti mətbəx kənd bişirilir yer
+təcili: zaman tibb təhlükə sürət
+səbət: əşya saxlama taxta alış meyvə
+təzə: xassə müsbət yeməli
+ustad: peşə sənət hörmət insan bilik təhsil
+göyərçin: quş canlı uçur ağ sakit şəhər kiçik
+kompas: alət səyahət dəniz coğrafiya texnika kiçik
+çəngəl: alət mətbəx süfrə metal kiçik kəsici
+ördək: quş canlı su kənd uçur yeməli
+dəhşət: hiss mənfi təhlükə emosiya
+göyərti: yeməli yaşıl bitki mətbəx süfrə bostanda_bitir
+şahzadə: insan ailə hakimiyyət nağıl kişi gözəllik
+kosmetika: gözəllik qadın bədən alış kimya
+geniş: xassə ölçü iri
+vedrə: qab əşya su saxlama metal ev
+aclıq: mənfi yeməli bədən hiss təhlükə
+qüllə: bina tikinti uzun yer müdafiə
+kurort: yer istirahət səyahət yay dəniz sağlamlıq
+tənha: hiss insan sakit mənfi
+intizam: əxlaq hərbi məktəb idarə sıra
+izdiham: insan qrup şəhər yer
+fit: eşidilir idman səs yarış
+kod: rəqəm texnika məlumat kompüter yazı
+ixtira: elm texnika uğur ağıl tədqiqat
+konfrans: danışıq elm görüş rəsmi qrup
+maraq: hiss müsbət ağıl pul
+məbəd: bina din ibadət qədim yer
+tikiş: tikiş parça iş alət tibb geyilən
+miqdar: ölçü rəqəm riyaziyyat
+üfüq: göy təbiət uzaq görmə dəniz
+vulkan: dağ od isti təhlükə təbiət coğrafiya
+xalat: geyilən parça ev tibb
+bağban: peşə insan bağ əkin iş
+bürc: göy kosmos qədim tikinti müdafiə inanc
+iyul: zaman təqvim yay mövsüm isti
+məhəllə: yer şəhər yaşayış insan qrup
+çəkmə: geyilən ayaq qış material
+qalxan: silah müdafiə döyüş metal qədim hərbi
+ütü: alət ev isti elektrik parça
+müdrik: ağıl insan müsbət bilik xassə
+təqaüd: pul maliyyə dövlət təhsil
+xasiyyət: xassə insan əxlaq
+yarım: ölçü rəqəm parça
+ofisiant: peşə insan süfrə yer xidmət
+mehmanxana: bina yer səyahət yuxu istirahət
+hörümçək: canlı heyvan kiçik təhlükə tikiş həşərat
+milçək: canlı həşərat uçur kiçik yay mənfi
+qəhvəyi: rəng xassə torpaq
+mənbə: məlumat su yer başlanğıc
+lent: parça əşya uzun görmə eşidilir
+yaxa: geyilən parça bədən
+kütlə: ölçü ağır insan qrup elm
+xoş: müsbət hiss sevinc xassə
+imperiya: dövlət hakimiyyət tarix qədim iri
+nailiyyət: uğur müsbət iş yarış
+məsuliyyət: əxlaq vəzifə iş hüquq
+ehtiram: hörmət əxlaq müsbət hiss
+nəşr: yazı kağız oxunur ədəbiyyat iş
+kəndir: əşya uzun material saxlama alət
+cənub: coğrafiya yer isti
+əlyazma: yazı kağız qədim tarix ədəbiyyat
+arpa: dənli əkin yetişir yeməli sarı kənd
+düşərgə: yer istirahət hərbi uşaq yay təbiət
+sarğı: tibb parça bədən müalicə xəstəlik
+fındıq: yeməli ağacda_bitir yetişir payız meyvə bağ kiçik bərk
+həşərat: canlı heyvan kiçik uçur
+əlaqə: rabitə insan cəmiyyət
+piano: musiqi eşidilir alət sənət səhnə iri
+opera: musiqi səhnə sənət tamaşa eşidilir
+lələk: quş yumşaq uçur yazı bədən
+sərçə: quş canlı uçur kiçik şəhər eşidilir
+mülk: bina pul hüquq torpaq
+bilək: bədən orqan ayaq güc
+varis: ailə insan hüquq gələcək pul
+qatıq: yeməli maye ağ süfrə mətbəx
+əsəb: hiss mənfi bədən tibb emosiya
+div: nağıl iri güc qorxu mənfi
+sehr: nağıl inanc güc
+meh: hava sərin təbiət yay sakit
+tələ: alət təhlükə heyvan ov metal
+cəld: sürət hərəkət xassə müsbət
+sağlam: sağlamlıq müsbət bədən xassə
+oynaq: bədən orqan hərəkət
+çek: sənəd kağız pul alış ticarət
+qəbz: sənəd kağız pul rəsmi
+seminar: təhsil danışıq görüş elm qrup
+mövzu: fikir yazı danışıq məktəb
+emal: sənaye iş material
+ifadə: danışıq yazı dil görmə
+yubiley: mərasim şənlik təqvim zaman hədiyyə
+obraz: sənət səhnə ədəbiyyat görmə
+klassik: sənət qədim musiqi ədəbiyyat
+kvadrat: riyaziyyat ölçü rəqəm
+dahi: ağıl insan elm sənət müsbət
+investisiya: pul maliyyə ticarət gələcək iqtisadiyyat
+tədbir: görüş mərasim qrup fəaliyyət
+cild: kağız yazı bədən orqan
+laylay: musiqi eşidilir körpə yuxu sevgi ailə
+şəfqət: hiss sevgi müsbət əxlaq
+resept: tibb kağız yazı mətbəx sənəd müalicə
+şəfa: sağlamlıq tibb müalicə müsbət din
+mövsüm: zaman təqvim mövsüm təbiət
+badam: meyvə yeməli ağacda_bitir yetişir yay bağ bərk
+çinar: ağacda_bitir bitki iri yaşıl təbiət şəhər
+smartfon: texnika rabitə elektrik əşya kiçik
+parta: mebel məktəb taxta təhsil
+aslan: heyvan canlı yırtıcı güc iri sarı meşə
+nifrət: hiss mənfi emosiya
+oksigen: hava kimya elm bədən
+kirayə: pul ev maliyyə yaşayış
+zəncir: metal əşya uzun bərk
+daraq: alət gözəllik baş ev kiçik
+qızılgül: bitki gül gözəllik qırmızı bağ sevgi yaz hədiyyə
+bələdiyyə: dövlət idarə şəhər rəsmi
+axtarış: fəaliyyət tədqiqat hüquq
+ssenari: yazı səhnə sənət tamaşa
+şərab: içki maye süfrə üzüm qırmızı
+əşya: əşya ev material
+pensiya: pul dövlət maliyyə zaman
+cavan: insan zaman müsbət bədən
+ehsan: din mərasim süfrə ölüm
+bənna: peşə insan tikinti iş daş
+kobud: xassə mənfi əxlaq
+ərazi: yer coğrafiya torpaq dövlət ölçü
+dəbilqə: hərbi müdafiə metal baş döyüş geyilən
+gözətçi: peşə insan müdafiə gecə
+mərd: insan kişi güc əxlaq müsbət
+mikrob: canlı kiçik xəstəlik tibb elm
+abituriyent: insan təhsil məktəb gələcək
+tennis: idman oyun yarış
+imkan: gələcək güc müsbət
+vəd: danışıq gələcək söz əxlaq
+pis: mənfi xassə
+sülalə: ailə tarix qohum hakimiyyət
+qüvvə: güc elm hərbi
+nüfuz: hörmət güc cəmiyyət hakimiyyət
+sadə: xassə sakit
+namizəd: insan siyasət yarış gələcək
+mexanizm: texnika alət metal hərəkət
+artım: rəqəm iqtisadiyyat ölçü gələcək
+bürünc: metal material sarı sənət
+kiloqram: ölçü rəqəm ağır
+mirvari: daş dəniz parlaq ağ gözəllik qadın hədiyyə
+çap: yazı kağız texnika sənaye
+fəlsəfə: elm fikir ağıl bilik
+gündüz: zaman günəş işıq
+teleskop: alət göy kosmos elm görmə
+ərik: meyvə yeməli şirin ağacda_bitir yetişir yay bağ sarı
+əmanət: pul maliyyə saxlama
+qoruq: yer təbiət heyvan meşə müdafiə
+batareya: elektrik enerji əşya texnika
+gitara: musiqi alət eşidilir taxta sənət
+bəxt: inanc gələcək hiss
+ilıq: temperatur xassə rahat
+daxma: bina ev kiçik kənd
+sakin: insan yaşayış yer
+kibrit: od əşya kiçik taxta ev
+yeniyetmə: insan uşaq zaman
+kilid: metal əşya müdafiə ev alət
+xoruz: quş canlı heyvan kənd eşidilir yeməli
+buynuz: heyvan baş bərk bədən
+sabah: zaman gələcək günəş
+yaxın: ölçü yer qohum
+bərbər: peşə insan gözəllik baş kəsici
+konfet: şirin yeməli uşaq hədiyyə kiçik
+video: görmə eşidilir texnika sənət
+müddət: zaman ölçü
+tünd: rəng xassə qaranlıq
+zindan: yer bina hüquq qaranlıq mənfi
+nizə: silah döyüş qədim uzun metal ov
+model: gözəllik nümunə insan texnika sənət
+qeyd: yazı kağız məlumat
+yurd: vətən yer ev yaşayış
+makiyaj: gözəllik qadın rəng
+ləyaqət: əxlaq hörmət müsbət insan
+vanna: ev su əşya istirahət
+kasa: qab mətbəx süfrə əşya
+iştaha: yeməli hiss bədən dad
+qarışqa: canlı həşərat kiçik iş torpaq
+uçqun: dağ təhlükə qış təbiət
+şimal: coğrafiya yer soyuq
+əzab: hiss mənfi emosiya
+komissiya: dövlət qrup rəsmi idarə
+albom: kağız görmə musiqi saxlama keçmiş
+həvəs: hiss müsbət emosiya
+festival: şənlik mərasim sənət tamaşa qrup
+zireh: hərbi müdafiə metal döyüş bərk
+peyğəmbər: din insan tarix ibadət
+başlanğıc: zaman sıra
+müasir: zaman xassə texnika
+ittiham: hüquq mənfi danışıq
+mütəxəssis: peşə bilik insan
+dəyər: pul dəyər ölçü əxlaq
+risk: təhlükə gələcək maliyyə
+yelkən: dəniz nəqliyyat parça külək səyahət
+şəlalə: su təbiət dağ eşidilir gözəllik
+bibi: qohum ailə qadın insan
+sirkə: maye turş mətbəx kimya
+nimçə: qab mətbəx süfrə kiçik yuvarlaq
+zökəm: xəstəlik bədən soyuq qış tibb
+paxlava: şirin yeməli bişirilir mətbəx süfrə şənlik
+göbələk: yeməli meşə bitki payız bişirilir
+ritm: musiqi eşidilir hərəkət
+samovar: mətbəx isti od su metal süfrə
+villa: bina ev istirahət yay pul
+sentyabr: zaman təqvim payız mövsüm məktəb
+noyabr: zaman təqvim payız mövsüm soyuq
+salam: danışıq söz hörmət görüş
+dəqiqə: zaman ölçü rəqəm
+sarımsaq: tərəvəz yeməli acı mətbəx torpaqda_bitir
+vəzir: hakimiyyət insan dövlət tarix oyun
+qəzəl: ədəbiyyat yazı sevgi oxunur
+istiot: mətbəx acı qara yeməli
+rentgen: tibb texnika bədən görmə
+brilyant: daş parlaq pul gözəllik qadın bərk
+ceyran: heyvan canlı ot_yeyir sürət gözəllik
+böyrək: bədən orqan tibb yeməli
+endirim: ticarət pul alış müsbət
+balkon: bina ev yer hava
+qaraj: bina nəqliyyat saxlama təkər
+menyu: süfrə yeməli kağız yazı sıra
+banan: meyvə yeməli şirin yetişir tropik sarı
+süpürgə: alət ev təmizlik
+mismar: alət metal tikinti kiçik bərk
+çaydan: qab mətbəx isti su metal süfrə
+svetofor: yol nəqliyyat işıq qırmızı yaşıl sarı şəhər
+skamya: mebel taxta istirahət yer
+mayak: bina dəniz işıq nəqliyyat
+ferma: yer kənd heyvan iş əkin
+zürafə: heyvan canlı iri uzun ot_yeyir sarı
+timsah: heyvan canlı su yırtıcı iri təhlükə yaşıl
+delfin: heyvan canlı su dəniz ağıl
+sincab: heyvan canlı kiçik meşə
+tısbağa: heyvan canlı su bərk ot_yeyir
+leylək: quş canlı uçur yaz uzun ağ
+qarğa: quş canlı uçur qara eşidilir
+supermarket: bina ticarət alış yer yeməli şəhər
+qatil: insan mənfi hüquq ölüm təhlükə
+gülüş: sevinc müsbət eşidilir emosiya
