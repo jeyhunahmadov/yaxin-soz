@@ -1824,3 +1824,5 @@ Başlanğıcla eyni; geri alma olmadı. engine.js dəyişməyib.
 etiketli söz 822, etiket 250; del.js: söndürülən 41520, aktiv 35082
 meta.json: 5088231 bayt
 alma yoxlaması: qarpız 50, xiyar 120, bostan 119, yetişmək 29
+## 2026-12-08 — çıxarılan sözlər qaytarıldı
+Nadirlik üzrə avtomatik silmə ləğv edildi (gündəlik sözlər də çıxmışdı). Yalnız del_user.txt söndürülü qaldı.

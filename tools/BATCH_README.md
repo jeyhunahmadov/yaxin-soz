@@ -17,4 +17,4 @@ Düzəldilməmiş sözləri tapmaq üçün: `node -e "const m=require('./site/me
 
 AVTOMATİK DOLDURMA: build_c.js-dən sonra HƏMİŞƏ `node tools/graph.js` işlət (meta.json "gr" açarını yenidən qurur; engine yalnız əl siyahısı olmayan gizli sözlər üçün istifadə edir). "g" açarı mövzu adlarıdır, ona toxunma. engine.js dəyişsə, fn/engine.js-i də eyniləşdir. Qeydlər: tools/LOG.md.
 
-NADİR SÖZLƏR (istifadəçi istəyi): oyunda yalnız tanış Azərbaycan sözləri olmalıdır. Hər işləmədə graph.js və build_tags.js-dən SONRA `node tools/del.js` işlət (meta.json "x"). İstifadəçinin yararsız dediyi sözləri tools/del_user.txt-ə, səhvən çıxanları tools/keep.txt-ə əlavə et. Siyahılara nadir/alınma-anlaşılmaz söz yazma.
+NADİR SÖZLƏR: graph.js və build_tags.js-dən SONRA `node tools/del.js` işlət. O, yalnız tools/del_user.txt-dəki sözləri çıxarır. Siyahıya yalnız istifadəçinin göstərdiyi sözləri əlavə et; avtomatik və ya nadirlik üzrə SİLMƏ (istifadəçi buna etiraz edib).
