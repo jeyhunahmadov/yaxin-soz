@@ -1,0 +1,260 @@
+tufan: təbiət hava külək yağıntı təhlükə fəlakət dəniz güc
+müdir: insan peşə idarə iş rəsmi hakimiyyət
+düz: xassə doğru əxlaq müsbət riyaziyyat ölçü yer
+qanad: bədən quş uçur orqan nəqliyyat
+tapşırıq: iş təhsil məktəb fəaliyyət idarə sual
+qardaş: insan qohum ailə kişi sevgi
+millət: xalq cəmiyyət vətən dövlət tarix insan
+stansiya: yer bina nəqliyyat yol səyahət texnika
+zabit: insan peşə hərbi döyüş rəsmi silah
+sifət: bədən baş görmə gözəllik emosiya dil
+pasport: sənəd rəsmi səyahət dövlət kağız
+qəbul: rəsmi idarə təhsil hərəkət fəaliyyət
+kürək: bədən alət taxta kənd
+iclas: rəsmi idarə danışıq görüş qrup fəaliyyət
+direktor: insan peşə idarə iş rəsmi hakimiyyət
+analiz: tibb elm tədqiqat qan kimya
+parlament: dövlət siyasət hakimiyyət bina hüquq qrup
+ödəniş: pul maliyyə ticarət alış
+kostyum: geyilən parça rəsmi tikiş səhnə
+oğul: insan qohum ailə kişi uşaq
+adam: insan canlı cəmiyyət
+qəsr: bina tikinti yaşayış tarix daş hakimiyyət qədim
+aktyor: insan peşə sənət səhnə tamaşa
+odun: material taxta od isti meşə kənd
+xörək: yeməli bişirilir süfrə mətbəx isti
+cinayət: hüquq mənfi təhlükə qan fəaliyyət
+toyuq: heyvan quş yeməli kənd canlı
+televizor: texnika ev əşya elektrik görmə eşidilir istirahət
+sayt: rabitə məlumat texnika yazı oxunur
+boşqab: qab süfrə mətbəx əşya şüşə yuvarlaq
+çiyin: bədən
+kapitan: insan peşə hərbi dəniz nəqliyyat idman
+cərrah: insan peşə tibb xəstəxana sağlamlıq
+klinika: bina yer tibb sağlamlıq xəstəxana xəstəlik
+çimərlik: yer dəniz yay istirahət su isti
+ərizə: sənəd rəsmi yazı kağız idarə hüquq
+institut: bina təhsil elm məktəb yer tədqiqat
+qayıq: nəqliyyat su dəniz taxta
+palto: geyilən qış parça isti tikiş
+liman: yer dəniz nəqliyyat ticarət su
+kubok: yarış idman uğur hədiyyə metal qab
+vəkil: insan peşə hüquq müdafiə danışıq
+sultan: insan hakimiyyət tarix qədim dövlət
+padşah: insan hakimiyyət tarix qədim dövlət
+masa: mebel ev əşya taxta süfrə
+hökmdar: insan hakimiyyət tarix qədim dövlət güc
+arvad: insan qadın ailə qohum
+qaş: bədən baş gözəllik tük
+sərnişin: insan nəqliyyat səyahət yol
+buxar: su isti hava temperatur bişirilir
+sədaqət: hiss əxlaq müsbət sevgi
+çəki: ölçü ağır rəqəm alət
+yaylaq: yer dağ yay təbiət kənd ot_yeyir
+pəhləvan: insan idman güc yarış döyüş iri
+tanrı: din ibadət göy güc inanc
+yardım: müsbət fəaliyyət əxlaq cəmiyyət
+komandir: insan peşə hərbi hakimiyyət döyüş
+tülkü: heyvan canlı meşə vəhşi tük ağıl
+kassa: pul alış ticarət yer maliyyə
+dodaq: bədən baş qırmızı gözəllik
+nitq: danışıq dil eşidilir səhnə
+televiziya: rabitə məlumat tamaşa görmə texnika
+mətn: yazı oxunur kağız ədəbiyyat məlumat
+tük: bədən yumşaq incə heyvan
+zəfər: uğur döyüş sevinc yarış müsbət
+namaz: din ibadət fəaliyyət
+temperatur: ölçü temperatur isti soyuq hava xəstəlik
+kabel: elektrik texnika material rabitə uzun metal
+içki: içki maye süfrə yeməli
+mərtəbə: bina tikinti ev sıra
+şirə: içki maye şirin meyvə yeməli
+zaman: zaman ölçü keçmiş gələcək
+taxt: mebel hakimiyyət taxta qədim
+vərəq: kağız yazı məktəb oxunur
+xanım: insan qadın
+ədəd: rəqəm riyaziyyat ölçü
+qulaq: bədən baş orqan eşidilir
+hökumət: dövlət hakimiyyət siyasət idarə qrup
+muğam: musiqi sənət xalq mədəniyyət eşidilir qədim
+şəbəkə: rabitə texnika elektrik məlumat
+şirniyyat: yeməli şirin süfrə bişirilir şənlik
+yanacaq: maye enerji nəqliyyat od material
+beyin: bədən orqan baş ağıl yaddaş
+beton: material tikinti bərk daş
+ədəbiyyat: ədəbiyyat sənət yazı oxunur elm
+tərəf: yer yol coğrafiya
+sap: tikiş parça incə uzun
+foto: görmə sənət kağız yaddaş
+qayda: hüquq rəsmi cəmiyyət
+nəğmə: musiqi eşidilir sənət sevinc
+söhbət: danışıq eşidilir dil görüş
+mədə: bədən orqan yeməli
+quzu: heyvan canlı kənd körpə ot_yeyir yumşaq yaz
+hekayə: ədəbiyyat yazı oxunur sənət
+orqan: bədən orqan idarə
+inam: hiss əxlaq müsbət din
+məğlubiyyət: yarış döyüş mənfi idman
+ziyafət: şənlik süfrə mərasim yeməli
+stul: mebel ev əşya taxta
+operator: insan peşə texnika rabitə iş
+pilləkən: bina tikinti ev yol
+üzük: metal gözəllik hədiyyə yuvarlaq mərasim parlaq
+çəmən: yer təbiət yaşıl bitki yaz ot_yeyir
+mərkəz: yer coğrafiya şəhər
+qurd: heyvan canlı meşə vəhşi təhlükə
+dükan: bina yer alış ticarət
+qəzet: kağız yazı oxunur məlumat
+axın: su hərəkət maye
+nəm: su hava yağıntı
+karandaş: alət yazı məktəb taxta rəng
+qabıq: bitki meyvə bərk ağac
+yamac: yer dağ təbiət coğrafiya
+novruz: şənlik mərasim yaz xalq od süfrə
+fəlakət: mənfi təhlükə təbiət ölüm
+damar: bədən qan orqan
+nikah: ailə mərasim sevgi rəsmi hüquq
+mübahisə: danışıq mənfi emosiya
+texnologiya: texnika elm sənaye gələcək
+nəvə: insan qohum ailə uşaq
+orta: yer ölçü
+alın: bədən baş
+keçid: yol yer hərəkət
+təqvim: zaman rəqəm kağız
+sıra: sıra rəqəm yer
+mis: metal material qırmızı qab
+velosiped: nəqliyyat təkər idman istirahət metal
+kömür: material enerji od mədən daş qaranlıq
+təpə: yer təbiət coğrafiya
+gömrük: dövlət idarə ticarət yol
+hovuz: su yer yay istirahət idman
+inanc: din əxlaq xalq ibadət
+hasar: tikinti daş müdafiə
+dəhliz: bina ev yer uzun
+bala: körpə uşaq heyvan kiçik sevgi
+ada: yer dəniz su coğrafiya təbiət
+metro: nəqliyyat yol şəhər elektrik stansiya
+aşağı: yer ölçü
+dəstək: müsbət müdafiə fəaliyyət
+düşüncə: ağıl baş yaddaş
+qaşıq: alət mətbəx süfrə metal
+tar: musiqi alət sənət eşidilir xalq taxta
+cəza: hüquq mənfi
+tunel: yol tikinti qaranlıq uzun nəqliyyat
+kül: od material
+ünvan: yer məlumat yazı şəhər
+qısa: xassə ölçü kiçik
+mələk: din göy gözəllik müsbət
+bənd: su tikinti yazı hüquq ədəbiyyat
+divan: mebel ev əşya rahat dövlət ədəbiyyat
+hökm: hüquq hakimiyyət rəsmi
+marşrut: yol nəqliyyat səyahət
+mürəbbə: yeməli şirin süfrə meyvə bişirilir
+sahə: yer ölçü torpaq əkin
+dovşan: heyvan canlı meşə ot_yeyir yumşaq tük
+dairə: yuvarlaq riyaziyyat musiqi idarə
+bəy: insan kişi tarix mərasim
+sütun: tikinti bina daş uzun
+tale: gələcək inanc ömür
+ixrac: ticarət maliyyə dövlət
+dərd: hiss emosiya mənfi
+hadisə: zaman məlumat
+yorğan: ev əşya yumşaq isti yuxu parça
+kol: bitki yaşıl meşə bağ
+ehtiyat: saxlama maliyyə
+benzin: maye yanacaq enerji nəqliyyat
+ömür: zaman canlı keçmiş gələcək
+dərəcə: ölçü rəqəm temperatur
+rejissor: insan peşə sənət səhnə tamaşa
+xeyir: müsbət əxlaq maliyyə
+jurnalist: insan peşə məlumat yazı
+həftə: zaman
+professor: insan peşə elm təhsil
+itki: mənfi hiss ölüm
+mikrofon: texnika alət eşidilir səhnə rabitə
+ibadət: din ibadət fəaliyyət
+toxum: bitki əkin kiçik torpaq dənli
+kanal: su yol rabitə
+adət: xalq mədəniyyət keçmiş cəmiyyət
+bəstəkar: insan peşə musiqi sənət
+qeydiyyat: sənəd rəsmi yazı idarə
+miras: ailə maliyyə keçmiş hüquq
+reklam: ticarət məlumat alış görmə
+saz: musiqi alət sənət eşidilir xalq taxta
+deputat: insan peşə siyasət dövlət hakimiyyət
+eyvan: bina ev yer hava
+tər: bədən maye isti
+atəş: od silah hərbi döyüş
+kətan: parça material bitki əkin
+fabrik: bina sənaye iş yer
+qəhvə: içki isti süfrə bitki
+yastıq: ev əşya yumşaq yuxu parça
+sübut: hüquq elm tədqiqat
+aeroport: yer bina nəqliyyat səyahət uçur
+dar: kiçik ölçü yol
+əsər: sənət ədəbiyyat yazı
+siyasət: siyasət dövlət hakimiyyət cəmiyyət
+cəsarət: hiss əxlaq müsbət güc döyüş
+vəsiqə: sənəd rəsmi kağız
+boks: idman yarış döyüş güc
+mavi: rəng mavi göy
+təkər: təkər nəqliyyat yuvarlaq
+qartal: heyvan quş uçur dağ vəhşi güc göy
+müəssisə: bina iş sənaye idarə
+səbr: hiss əxlaq müsbət sakit
+arayış: sənəd rəsmi kağız məlumat
+kənar: yer
+rəqib: insan yarış idman
+nazir: insan peşə dövlət hakimiyyət siyasət
+tüfəng: silah hərbi metal döyüş təhlükə
+kilsə: bina din ibadət yer
+hesabat: sənəd yazı rəsmi maliyyə rəqəm
+dəsmal: parça ev əşya yumşaq su
+cümlə: dil yazı danışıq oxunur
+istedad: bacarıq sənət müsbət ağıl
+zəhər: təhlükə ölüm kimya maye
+karvan: nəqliyyat yol səyahət ticarət qədim
+şorba: yeməli bişirilir isti süfrə maye
+rəf: mebel ev əşya saxlama taxta
+can: canlı bədən sevgi
+gəzinti: istirahət hərəkət hava
+mədən: yer metal daş sənaye
+öküz: heyvan canlı kənd ot_yeyir güc iri
+naqil: elektrik metal uzun texnika rabitə
+turşu: yeməli turş süfrə saxlama tərəvəz
+yetim: insan uşaq ailə dərd
+iki: rəqəm
+cərəyan: elektrik enerji hərəkət
+ildırım: hava təbiət işıq elektrik göy yağıntı
+uca: xassə ölçü dağ
+yalan: danışıq mənfi əxlaq
+qoz: meyvə yeməli ağacda_bitir bərk payız yetişir
+kosmos: kosmos göy elm uzaq qaranlıq
+traktor: nəqliyyat texnika kənd əkin təkər
+tənəffüs: məktəb istirahət zaman bədən
+vəhşi: xassə heyvan təbiət meşə təhlükə
+tank: hərbi silah nəqliyyat metal döyüş
+otlaq: yer yaşıl ot_yeyir kənd təbiət
+yanvar: zaman qış soyuq
+salat: yeməli süfrə tərəvəz
+tor: alət balıq toxunur
+möcüzə: din inanc müsbət
+çamadan: əşya səyahət saxlama
+fərman: sənəd hakimiyyət rəsmi dövlət
+arxiv: sənəd saxlama keçmiş tarix bina
+təzyiq: güc ölçü sağlamlıq hava qan
+ağsaqqal: insan kişi qoca cəmiyyət ağıl
+ilan: heyvan canlı təhlükə zəhər uzun
+melodiya: musiqi eşidilir sənət
+giriş: yer bina yol
+sükan: nəqliyyat alət idarə yuvarlaq
+dırnaq: bədən bərk gözəllik
+güllə: silah hərbi metal döyüş təhlükə
+qəbir: ölüm yer torpaq daş din
+zərbə: güc hərəkət döyüş
+kreslo: mebel ev rahat yumşaq
+tac: hakimiyyət metal parlaq tarix baş
+zəlzələ: təbiət fəlakət təhlükə torpaq
+ərzaq: yeməli alış saxlama
+həqiqət: əxlaq müsbət
+baxış: görmə bədən
