@@ -78,6 +78,8 @@ function rank(word){
  {const k0=key.slice();for(let i=0;i<n;i++){const b=BASE[i];if(b>=0&&b!==s&&W[b]!==word&&!nearSet.has(i)&&!W[i].startsWith(word))key[i]=Math.max(key[i],k0[b]*2+120)}}
  // uzun əl siyahısı varsa, o siyahı əsasdır: siyahıdan kənar sözlər onun arxasında modelin sırası ilə gəlir
  if(near.length>=40){const off=near.length*1.1+4;for(let i=0;i<n;i++)if(i!==s&&!nearSet.has(i)&&key[i]<1e8)key[i]+=off}
+ // "alma" həm də "almaq"ın inkarı/adı kimi oxunur: meyvə mənasında fel adları (etmə, olma, götürmə…) ən arxaya
+ if(word==='alma')for(let i=0;i<n;i++){const w=W[i];if(i!==s&&!nearSet.has(i)&&/(ma|mə)$/.test(w)&&(ix.has(w+(w.endsWith('ma')?'q':'k'))||/.(alma|olma|salma|yolma|vermə|etmə|olunma|edilmə)$/.test(w)&&w!=='palma'))key[i]+=n}
  for(const w of BADW){const i=ix.get(w);if(i!==undefined)key[i]=1e9+i}
  idx.sort((x,y)=>key[x]-key[y]);
  const order=[s,...idx],R=new Int32Array(n);order.forEach((i,p)=>R[i]=p+1);

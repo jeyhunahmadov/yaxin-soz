@@ -1655,3 +1655,15 @@ pick 3547 əl 1373 pick-də qalan 2187 qraflı 1837 median 319 qrafsız qalan 35
 etiketli söz 305 etiket 200 atılan 
 meta.json: 4535124 bayt
 alma yoxlaması (rk.js): qarpız 46→14, xiyar 612→269, bostan 3211→1546, yetişmək 6912→3131
+
+## 2026-12-08 — istifadəçi rəyi: alma üçün yetişmək çox uzaqda idi (3131)
+Səbəb: alma-nın köhnə əl siyahısı 24 sözdü (<40), qalanını model sıralayırdı və 'alma'nı 'almaq' feli ilə qarışdırırdı.
+Düzəliş: curated84 (tam siyahı); engine.js/fn: yalnız 'alma' üçün fel adları arxaya. yetişmək 3131→29.
+Açıq məsələ: 137 pick sözünün əl siyahısı 40-dan qısadır.
+- alma: armud meyvə heyva nar şaftalı ərik gilas ağac meyvəçi bağ üzüm gavalı albalı portağal şirə mürəbbə kompot qırmızı yaşıl şirin turş yemək əncir banan limon naringi alça yetişmək şirəli dərmək yığmaq bağban məhsul budaq qabıq çəyirdək tum payız yetişdirmək kal almalıq dad ləzzətli sulu dişləmək soymaq qovun yemiş qarpız çiyələk
+```
+evalset.txt  cüt 192 median 6 ≤100 99% ≤1000 100% >20000 0%
+holdout.txt  cüt 66 median 4 ≤100 98% ≤1000 100% >20000 0%
+two.txt      cüt 32 median 14 ≤100 96% ≤1000 96% >20000 0%
+rare.txt     cüt 29 median 64 ≤100 55% ≤1000 96% >20000 0%
+```
