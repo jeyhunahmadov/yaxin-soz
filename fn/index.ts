@@ -7,19 +7,21 @@ const URL_ = Deno.env.get("SUPABASE_URL")!, KEY = Deno.env.get("SUPABASE_SERVICE
 const CORS = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "apikey,content-type,authorization", "Access-Control-Allow-Methods": "POST,GET,OPTIONS" };
 const out = (o: unknown, s = 200) => new Response(JSON.stringify(o), { status: s, headers: { ...CORS, "Content-Type": "application/json" } });
 
-let loading: Promise<void> | null = null, W: string[] = [];
+let loading: Promise<void> | null = null, W: string[] = [], LONG = new Set<string>();
 function load() {
   return loading ??= (async () => {
     const [m, b] = await Promise.all([fetch(SITE + "meta.json"), fetch(SITE + "data.bin")]);
     if (!m.ok || !b.ok) throw Error("assets");
-    Engine.init(await m.json(), await b.arrayBuffer()); W = Engine.words();
+    const meta = await m.json();
+    Engine.init(meta, await b.arrayBuffer()); W = Engine.words();
+    LONG = new Set(Object.keys(meta.c).filter((w) => meta.c[w][0].length >= 40));
   })().catch((e) => { loading = null; throw e; });
 }
 const cache = new Map<string, any>();
 // gizli sözün əl ilə düzülmüş qonşuları 2-ci sıradan başlayır, qalanları öz sırası ilə arxaya keçir
 function curate(word: string, R: any) {
   const list = (CURATED as Record<string, string>)[word];
-  if (!list) return R;
+  if (!list || LONG.has(word)) return R; // saytdakı uzun əl siyahısı varsa, o əsasdır
   const top = [R.order[0], ...list.split(" ").map((w) => Engine.index(w)).filter((i) => i !== undefined)];
   const set = new Set(top);
   const order = [...top, ...Array.from(R.order as ArrayLike<number>).filter((i) => !set.has(i))];

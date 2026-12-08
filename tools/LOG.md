@@ -1739,3 +1739,6 @@ engine.js/fn: etiket qatı artıq əl siyahısını keçmir (bunsuz holdout medi
 pick 3697 əl 1423 pick-də qalan 2287 qraflı 1942 median 310 qrafsız qalan 345
 etiketli söz 562 etiket 244 atılan 
 meta.json: 4697291 bayt
+
+## 2026-12-08 — Netlify və Supabase yeniləndi (istifadəçi istədi)
+ys-play v3: yeni engine.js; saytda 40+ sözlük əl siyahısı varsa, fn/curated.js tətbiq olunmur. Repodakı 'pool' əməli serverə YÜKLƏNMƏDİ.
