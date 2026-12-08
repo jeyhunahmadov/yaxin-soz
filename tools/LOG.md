@@ -1829,3 +1829,6 @@ Nadirlik üzrə avtomatik silmə ləğv edildi (gündəlik sözlər də çıxmı
 
 ## 2026-12-08 — qeyri-adi alınma sözlər (istifadəçi nümunələri)
 188 söz əllə seçilib del_user.txt-ə əlavə edildi; cəmi 409 söndürülü.
+
+## 2026-12-08 — nadir namizədlərin əllə yoxlanması
+Sıralamalarda ilk 500-də görünən 13280 namizəd oxunub yoxlandı, qeyri-adi alınma/ixtisas sözləri del_user.txt-ə əlavə edildi.
