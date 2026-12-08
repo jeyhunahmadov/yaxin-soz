@@ -1826,3 +1826,6 @@ meta.json: 5088231 bayt
 alma yoxlaması: qarpız 50, xiyar 120, bostan 119, yetişmək 29
 ## 2026-12-08 — çıxarılan sözlər qaytarıldı
 Nadirlik üzrə avtomatik silmə ləğv edildi (gündəlik sözlər də çıxmışdı). Yalnız del_user.txt söndürülü qaldı.
+
+## 2026-12-08 — qeyri-adi alınma sözlər (istifadəçi nümunələri)
+188 söz əllə seçilib del_user.txt-ə əlavə edildi; cəmi 409 söndürülü.
