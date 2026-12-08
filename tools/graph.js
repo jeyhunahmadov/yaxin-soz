@@ -1,7 +1,7 @@
 // Əl siyahılarından (meta.c) qraf qurur və əl siyahısı olmayan hər söz üçün avtomatik yaxın siyahı çıxarır -> meta.json "gr"
 // (meta.g artıq mövzu adları üçün istifadə olunur, ona görə ayrıca açar)
 const fs=require('fs'),path=require('path');
-function build(m,{max=50,hop=30,alpha=.8,minScore=.12}={}){
+function build(m,{max=400,hop=100,alpha=1.2,minScore=.02}={}){
  const ix=new Map(m.w.map((w,i)=>[w,i]));
  const cur=new Map();for(const [w,v] of Object.entries(m.c)){const s=ix.get(w);if(s!==undefined)cur.set(s,v[0])}
  const wt=p=>1/(1+p/12);
@@ -26,5 +26,6 @@ function build(m,{max=50,hop=30,alpha=.8,minScore=.12}={}){
  return res}
 module.exports=build;
 if(require.main===module){const f=path.join(__dirname,'..','site','meta.json');const m=JSON.parse(fs.readFileSync(f));
- m.gr=build(m);fs.writeFileSync(f,JSON.stringify(m));
+ const pk=new Set((m.pick||[]).map(i=>m.w[i]));const g=build(m);m.gr={};for(const k of Object.keys(g))if(pk.has(k))m.gr[k]=g[k];
+ fs.writeFileSync(f,JSON.stringify(m));
  const n=Object.keys(m.gr).length;console.log('əl siyahısı',Object.keys(m.c).length,'avtomatik dolan',n,'lüğət',m.w.length)}

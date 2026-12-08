@@ -1,0 +1,35 @@
+alma: meyvə yeməli şirin ağacda_bitir yetişir payız bağ yuvarlaq qırmızı
+armud: meyvə yeməli şirin ağacda_bitir yetişir payız bağ
+gilas: meyvə yeməli şirin ağacda_bitir yetişir yaz_yay bağ qırmızı
+albalı: meyvə yeməli turş ağacda_bitir yetişir yay bağ qırmızı
+şaftalı: meyvə yeməli şirin ağacda_bitir yetişir yay bağ
+nar: meyvə yeməli ağacda_bitir yetişir payız bağ qırmızı
+üzüm: meyvə yeməli şirin yetişir payız bağ tənək
+heyva: meyvə yeməli ağacda_bitir yetişir payız bağ
+əncir: meyvə yeməli şirin ağacda_bitir yetişir payız bağ
+gavalı: meyvə yeməli ağacda_bitir yetişir yay bağ
+alça: meyvə yeməli turş ağacda_bitir yetişir yay bağ
+qarpız: meyvə yeməli şirin bostanda_bitir yetişir yay su yaşıl iri
+yemiş: meyvə yeməli şirin bostanda_bitir yetişir yay sarı iri
+banan: meyvə yeməli şirin yetişir tropik sarı
+portağal: meyvə yeməli sitrus yetişir qış narıncı
+naringi: meyvə yeməli sitrus yetişir qış narıncı
+limon: meyvə sitrus turş yetişir sarı
+xiyar: tərəvəz yeməli bostanda_bitir yetişir yay yaşıl salat
+pomidor: tərəvəz yeməli bostanda_bitir yetişir yay qırmızı salat
+badımcan: tərəvəz yeməli bostanda_bitir yetişir yay bənövşəyi
+bibər: tərəvəz yeməli bostanda_bitir yetişir yay acı
+kartof: tərəvəz yeməli torpaqda_bitir kök payız
+soğan: tərəvəz yeməli torpaqda_bitir kök acı
+kök: tərəvəz yeməli torpaqda_bitir narıncı
+kələm: tərəvəz yeməli bostanda_bitir payız yaşıl
+balqabaq: tərəvəz yeməli bostanda_bitir yetişir payız iri narıncı
+bostan: bostanda_bitir yetişir yay əkin tərəvəz meyvə torpaqda_bitir
+bağ: ağacda_bitir yetişir meyvə əkin yay payız torpaqda_bitir
+ağac: ağacda_bitir bitki meşə kök
+meyvə: meyvə yeməli şirin yetişir ağacda_bitir
+tərəvəz: tərəvəz yeməli bostanda_bitir yetişir
+yetişmək: yetişir böyümək əkin payız yay
+məhsul: yetişir əkin payız yeməli bostanda_bitir
+səbzə: yeməli yaşıl bostanda_bitir
+buğda: dənli əkin yetişir yay torpaqda_bitir

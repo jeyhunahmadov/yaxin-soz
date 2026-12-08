@@ -55,6 +55,12 @@ function rank(word){
  // əl siyahısı olmayan gizli söz: başqa siyahılardan çıxan qraf qonşuları (graph.js) zəif yaxınlıq kimi önə çəkilir
  const auto=new Set(!cur&&M.gr&&Object.prototype.hasOwnProperty.call(M.gr,word)?M.gr[word]:[]);
  {let p=0;for(const i of auto)if(i!==s)key[i]=Math.min(key[i],.8+1.3*p++ +.04*Math.min(key[i],3000))}
+ // xüsusiyyət (etiket) qatı: gizli sözlə ortaq xüsusiyyəti (yetişir, bostanda bitir, şirin…) çox olan sözlər dərin sıralamada irəli çəkilir
+ if(M.t){if(!M._wt){const wt=new Map();for(const [tag,l] of Object.entries(M.t)){const wgt=1/(1+Math.log10(Math.max(1,l.length/4)));for(const i of l){if(!wt.has(i))wt.set(i,[]);wt.get(i).push([tag,wgt])}}M._wt=wt}
+  const mine=M._wt.get(s);
+  if(mine){const mt=new Map(mine),ov=new Map();
+   for(const [i,l] of M._wt){if(i===s||nearSet.has(i))continue;let o=0;for(const [tag,wg] of l){if(mt.has(tag))o+=wg}if(o>0)ov.set(i,o)}
+   for(const [i,o] of ov)if(key[i]<1e8)key[i]*=Math.max(.07,1/(1+.9*o*o))}}
  for(const w of STOP.concat((DENY[word]||'').split(' '))){const i=ix.get(w);if(i!==undefined&&i!==s&&!nearSet.has(i))key[i]=600+key[i]*.01}
 
  // söz ailəsi (rəsm – rəssam – rəssamlıq): ailədən biri yaxındırsa, qalanları da uzaq düşmür
