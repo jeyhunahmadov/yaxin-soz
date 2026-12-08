@@ -1832,3 +1832,6 @@ Nadirlik üzrə avtomatik silmə ləğv edildi (gündəlik sözlər də çıxmı
 
 ## 2026-12-08 — nadir namizədlərin əllə yoxlanması
 Sıralamalarda ilk 500-də görünən 13280 namizəd oxunub yoxlandı, qeyri-adi alınma/ixtisas sözləri del_user.txt-ə əlavə edildi.
+
+## 2026-12-08 — son kütləvi silmə geri qaytarıldı
+İstifadəçi: içində normal sözlər var. 409 söz söndürülü qaldı. Növbəti addım: rəsmi lüğət faylı əsasında süzgəc.
