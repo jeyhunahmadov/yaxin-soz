@@ -1742,3 +1742,12 @@ meta.json: 4697291 bayt
 
 ## 2026-12-08 — Netlify və Supabase yeniləndi (istifadəçi istədi)
 ys-play v3: yeni engine.js; saytda 40+ sözlük əl siyahısı varsa, fn/curated.js tətbiq olunmur. Repodakı 'pool' əməli serverə YÜKLƏNMƏDİ.
+
+## 2026-12-08 — istifadəçi rəyi: nadir/anlaşılmaz sözlər (baken: barn, stapel, melpomena…)
+tools/del.js: 41549 söz söndürüldü (meta.x), qalan 35053. Random: asan=tam əl siyahılı, çətin=pick (bütün lüğət yox).
+```
+evalset.txt  cüt 192 median 6 ≤100 99% ≤1000 100% >20000 0%
+holdout.txt  cüt 66 median 4 ≤100 98% ≤1000 100% >20000 0%
+two.txt      cüt 32 median 13 ≤100 96% ≤1000 96% >20000 0%
+rare.txt     cüt 29 median 64 ≤100 62% ≤1000 100% >20000 0%
+```

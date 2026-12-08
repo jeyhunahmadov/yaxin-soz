@@ -69,7 +69,7 @@ async function day(q: any) {
   const R = rankOf(d.word);
   let state = q.token ? await db("ys_srv_state", { p_token: q.token, p_day: q.day }) : null;
   const clean = (a: unknown) => (Array.isArray(a) ? a.slice(0, 2000) : []).filter((w) => typeof w === "string" && Engine.index(w) !== undefined) as string[];
-  let words: string[] = state ? state.guesses : clean(q.words);
+  let words: string[] = clean(state ? state.guesses : q.words);
   const res: any = {};
   let kind = "", w = "";
   if (q.op === "guess") { w = W[idx(q.w)]; kind = "guess"; }
@@ -84,6 +84,7 @@ async function day(q: any) {
   if (kind && q.token) state = await db("ys_srv_move", { p_token: q.token, p_day: q.day, p_word: kind === "giveup" ? d.word : w, p_kind: kind });
   if (state) words = state.guesses;
   else if (w && !words.includes(w)) words = [...words, w];
+  words = words.filter((x) => Engine.index(x) !== undefined); // oyundan çıxarılmış sözlər
   const rank = (x: string) => R.rank[Engine.index(x)!];
   res.guesses = words.map((x) => [x, rank(x)]);
   if (w) res.last = [w, rank(w)];

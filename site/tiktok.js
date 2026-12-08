@@ -25,7 +25,7 @@ const nick=n=>{n=[...String(n||'').trim()].slice(0,18).join('');return n&&clean(
 
 // ---------- raund ----------
 const save=()=>store.set('ys_tok',T&&{...T,word:b64(T.word),rank:undefined});
-function pick(){const used=store.get('ys_tok_used',[]),set=new Set(used),pool=cfg.hard?Engine.words():Engine.pick().map(i=>Engine.words()[i]);
+function pick(){const used=store.get('ys_tok_used',[]),set=new Set(used),pool=Engine.pool(cfg.hard);
  let w,k=0;do w=pool[Math.random()*pool.length|0];while((!Engine.canSecret(w)||w.length<3||!clean(w)||set.has(w))&&++k<5000);
  store.set('ys_tok_used',[...used,w].slice(-400));return w}
 function newRound(){T={no:(T?.no||store.get('ys_tok_no',0))+1,word:pick(),guesses:[],last:null,until:0,win:null,at:Date.now(),best:Date.now()};

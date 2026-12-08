@@ -11,10 +11,10 @@ const BADW=new Set('sik sikmək amcıq daşşaq qəhbə qəhbəlik qəhbəxana f
 // qoşa şəkilçili törəmələr (balıqçılıq, şəhərsizlik, dilşünaslıq…)
 const LONG=/(çılıq|çilik|çuluq|çülük|sızlıq|sizlik|suzluq|süzlük|lılıq|lilik|şünaslıq|karlıq|xanalıq)$/;
 const DENY={at:'ağ su əl ət as ov',alma:'almaq vermə əlçalma tumsuz çuğundur',pişik:'pişi xoruz',qartal:'qart',bal:'ball bala yanaq',çay:'göl'};
-let M,W,ix,V8,VI,ROOT,SRC,PEN,norm,KI,FI;
+let X=new Set(),M,W,ix,V8,VI,ROOT,SRC,PEN,norm,KI,FI;
 const by=groups=>{const m=new Map();for(const g of groups||[])for(const i of g){if(!m.has(i))m.set(i,[]);m.get(i).push(g)}return m};
 // yalnız söz siyahısı (günün sözü və onlayn otaqlar üçün bu bəs edir)
-function load(meta){M=meta;W=M.w;ix=new Map(W.map((w,i)=>[w,i]))}
+function load(meta){M=meta;W=M.w;ix=new Map(W.map((w,i)=>[w,i]));X=new Set(M.x||[])}
 function init(meta,buf){load(meta);KI=by(M.k);FI=by(M.f);const n=W.length,d=D=M.d||128;let o=0;
  V8=new Int8Array(buf,0,M.nv*d);o=M.nv*d;const i32=()=>{const a=new Int32Array(buf.slice(o,o+n*4));o+=n*4;return a};
  VI=i32();ROOT=i32();SRC=i32();PEN=new Uint8Array(buf,o,n);
@@ -24,7 +24,7 @@ function init(meta,buf){load(meta);KI=by(M.k);FI=by(M.f);const n=W.length,d=D=M.
   for(let k=w.length-2;k>=3;k--){const b=ix.get(w.slice(0,k));if(b!==undefined&&SUF.test(w.slice(k))){BASE[i]=b;break}}}
  norm=new Float32Array(M.nv);for(let r=0;r<M.nv;r++){let s=0;for(let k=0;k<d;k++)s+=V8[r*d+k]**2;norm[r]=Math.sqrt(s)||1}}
 // gizli söz yalnız modeldə özünün vektoru olan sözlərdən seçilir (SRC=-2: vektor alt-sözlərdən qurulub)
-const canSecret=w=>ix.has(w)&&!BADW.has(w)&&VI[ix.get(w)]>=0&&SRC[ix.get(w)]!==-2;
+const canSecret=w=>ix.has(w)&&!BADW.has(w)&&!X.has(ix.get(w))&&VI[ix.get(w)]>=0&&SRC[ix.get(w)]!==-2;
 function rank(word){
  const s=ix.get(word),n=W.length,d=D,a=VI[s];
  const cos=new Float32Array(M.nv);let sum=0,sq=0,cnt=0;
@@ -81,9 +81,12 @@ function rank(word){
  // "alma" həm də "almaq"ın inkarı/adı kimi oxunur: meyvə mənasında fel adları (etmə, olma, götürmə…) ən arxaya
  if(word==='alma')for(let i=0;i<n;i++){const w=W[i];if(i!==s&&!nearSet.has(i)&&/(ma|mə)$/.test(w)&&(ix.has(w+(w.endsWith('ma')?'q':'k'))||/.(alma|olma|salma|yolma|vermə|etmə|olunma|edilmə)$/.test(w)&&w!=='palma'))key[i]+=n}
  for(const w of BADW){const i=ix.get(w);if(i!==undefined)key[i]=1e9+i}
+ for(const i of X)if(i!==s)key[i]=1e9+i // oyundan çıxarılmış nadir sözlər (tools/del.js)
  idx.sort((x,y)=>key[x]-key[y]);
  const order=[s,...idx],R=new Int32Array(n);order.forEach((i,p)=>R[i]=p+1);
  return {rank:R,order}}
-return {init,load,ready:()=>!!V8,rank,canSecret,index:w=>BADW.has(w)?undefined:ix.get(w),words:()=>W,easy:()=>M.easy,pick:()=>M.pick||M.easy}
+return {init,load,ready:()=>!!V8,rank,canSecret,index:w=>BADW.has(w)||X.has(ix.get(w))?undefined:ix.get(w),words:()=>W,easy:()=>M.easy,pick:()=>M.pick||M.easy,
+// təsadüfi oyun üçün gizli sözlər: asan = əl siyahısı tam olanlar, çətin = bütün seçilmiş sözlər
+pool:hard=>(M.pick||M.easy).map(i=>W[i]).filter(w=>canSecret(w)&&w.length>=3&&(hard||M.c[w]&&M.c[w][0].length>=40))}
 })();
 if(typeof module!=='undefined')module.exports=Engine;

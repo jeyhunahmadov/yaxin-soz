@@ -16,3 +16,5 @@ Hər işləmənin sonunda: `git add -A && git commit -m "N söz düzəldildi" &&
 Düzəldilməmiş sözləri tapmaq üçün: `node -e "const m=require('./site/meta.json');const c=m.c;console.log(m.pick.map(i=>m.w[i]).filter(w=>!c[w]).join(' '))"`
 
 AVTOMATİK DOLDURMA: build_c.js-dən sonra HƏMİŞƏ `node tools/graph.js` işlət (meta.json "gr" açarını yenidən qurur; engine yalnız əl siyahısı olmayan gizli sözlər üçün istifadə edir). "g" açarı mövzu adlarıdır, ona toxunma. engine.js dəyişsə, fn/engine.js-i də eyniləşdir. Qeydlər: tools/LOG.md.
+
+NADİR SÖZLƏR (istifadəçi istəyi): oyunda yalnız tanış Azərbaycan sözləri olmalıdır. Hər işləmədə graph.js və build_tags.js-dən SONRA `node tools/del.js` işlət (meta.json "x"). İstifadəçinin yararsız dediyi sözləri tools/del_user.txt-ə, səhvən çıxanları tools/keep.txt-ə əlavə et. Siyahılara nadir/alınma-anlaşılmaz söz yazma.

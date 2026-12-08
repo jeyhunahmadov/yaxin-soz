@@ -78,8 +78,7 @@ async function startDay(v,day){
  const d=await dayReq(G,'state');if(v!==view)return;
  take(d);draw()}
 function startRandom(all){
- const W_=Engine.words();let word;
- do{word=all?W_[Math.random()*W_.length|0]:W_[Engine.pick()[Math.random()*Engine.pick().length|0]]}while(!Engine.canSecret(word)||word.length<2);
+ const P=Engine.pool(all),word=P[Math.random()*P.length|0];
  G={day:null,no:null,word,g:[],h:0,done:0,R:Engine.rank(word)};saveLocal();draw()}
 function title(){return G.day?`SÖZ #${G.no} · ${nice(G.day)}`:'Random söz'}
 // arxiv: keçmiş günün sözü — ipucu və sayğaclar yoxdur
