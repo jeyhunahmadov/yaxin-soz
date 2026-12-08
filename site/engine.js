@@ -60,7 +60,7 @@ function rank(word){
   const mine=M._wt.get(s);
   if(mine){const mt=new Map(mine),ov=new Map();
    for(const [i,l] of M._wt){if(i===s||nearSet.has(i))continue;let o=0;for(const [tag,wg] of l){if(mt.has(tag))o+=wg}if(o>0)ov.set(i,o)}
-   for(const [i,o] of ov)if(key[i]<1e8)key[i]*=Math.max(.07,1/(1+.9*o*o))}}
+   for(const [i,o] of ov)if(key[i]<1e8)key[i]=Math.max(Math.min(key[i],near.length*1.1),key[i]*Math.max(.07,1/(1+.9*o*o)))}} // etiket əl siyahısını keçmir
  for(const w of STOP.concat((DENY[word]||'').split(' '))){const i=ix.get(w);if(i!==undefined&&i!==s&&!nearSet.has(i))key[i]=600+key[i]*.01}
 
  // söz ailəsi (rəsm – rəssam – rəssamlıq): ailədən biri yaxındırsa, qalanları da uzaq düşmür
