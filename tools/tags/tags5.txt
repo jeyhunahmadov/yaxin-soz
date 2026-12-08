@@ -1,0 +1,330 @@
+su: maye içki təbiət şəffaf sərin dəniz canlı yağıntı yağış temperatur mətbəx
+ev: bina yaşayış ailə yer tikinti istirahət rahat otaq qapı pəncərə
+yemək: yeməli süfrə mətbəx bişirilir dad ailə fəaliyyət qida
+xəstəxana: bina tibb müalicə sağlamlıq xəstəlik yer insan ağrı
+iş: iş fəaliyyət peşə əmək maliyyə vəzifə pul
+ay: göy kosmos gecə zaman işıq yuvarlaq mövsüm təqvim ölçü
+xəstəlik: tibb xəstəxana müalicə ağrı sağlamlıq mənfi təhlükə bədən
+ağ: rəng parlaq qar xassə süd
+oxumaq: fəaliyyət yazı kitab təhsil məktəb bilik oxunur musiqi eşidilir
+at: heyvan canlı ot_yeyir nəqliyyat sürət kənd hərəkət
+yazmaq: fəaliyyət yazı kağız təhsil məktəb ədəbiyyat sənəd
+ət: yeməli mətbəx bişirilir heyvan süfrə bədən qida
+üz: bədən baş görünüş gözəllik görmə insan
+ot: bitki yaşıl təbiət ot_yeyir yetişir bağ yaz
+yazı: yazı kağız mətn sənəd ədəbiyyat məktəb oxunur
+il: zaman ölçü vaxt mövsüm rəqəm ömür
+od: od isti yanır işıq təhlükə qırmızı enerji
+əl: bədən orqan insan toxunur iş
+sağlamlıq: sağlamlıq tibb bədən müsbət idman güc
+bişirmək: fəaliyyət mətbəx bişirilir yeməli isti od
+ad: söz insan sənəd danışılır yazı
+istilik: temperatur isti enerji od yay xassə
+kəsmək: fəaliyyət kəsici alət
+barmaq: bədən orqan toxunur kiçik insan
+uçmaq: hərəkət fəaliyyət uçur göy quş hava
+tikinti: tikinti bina inşaat iş material sənaye
+yumaq: fəaliyyət su təmizlik mətbəx
+it: heyvan canlı ev müdafiə kənd yırtıcı
+çəkmək: fəaliyyət güc sənət ölçü
+azadlıq: hüquq cəmiyyət müsbət dövlət siyasət
+vurmaq: fəaliyyət döyüş güc hərəkət mənfi
+orkestr: musiqi sənət səhnə eşidilir qrup
+almaq: fəaliyyət ticarət alış pul
+mart: mövsüm zaman yaz bayram təqvim
+qaçmaq: hərəkət fəaliyyət sürət idman ayaq
+güclü: güc xassə bədən müsbət
+dəstə: qrup insan cəmiyyət
+tikmək: fəaliyyət tikiş parça tikinti
+araşdırma: tədqiqat elm fəaliyyət məlumat bilik
+nazirlik: dövlət idarə hakimiyyət bina rəsmi
+cib: geyilən parça saxlama pul geyim
+iti: xassə kəsici sürət alət
+atom: elm fizika kimya kiçik enerji
+şalvar: geyim geyilən parça tikiş ayaq kişi
+kral: hakimiyyət dövlət insan tarix nağıl kişi
+tort: yeməli şirin süfrə bayram bişirilir şənlik
+açıq: xassə giriş
+gözəllik: gözəllik müsbət görünüş hiss moda
+kömək: müsbət fəaliyyət əxlaq insan
+camaat: insan qrup cəmiyyət xalq
+bölmə: sıra idarə qrup
+doğma: ailə vətən hiss sevgi qohum yaxın
+ixtisas: peşə təhsil bilik iş
+protokol: sənəd rəsmi yazı hüquq kağız
+gözləmək: gözləmək zaman fəaliyyət ümid
+xan: hakimiyyət tarix insan qədim kişi
+virus: xəstəlik tibb canlı kiçik təhlükə mənfi
+mühafizə: müdafiə fəaliyyət təhlükə
+gələcək: zaman gələcək ümid plan
+cəmiyyət: cəmiyyət insan qrup siyasət
+hərf: yazı dil kiçik məktəb oxunur
+rahat: rahat istirahət xassə müsbət
+tamaşaçı: tamaşa səhnə insan görmə sənət
+saqqal: tük baş kişi bədən
+hərarət: temperatur isti xəstəlik tibb
+matç: idman yarış oyun top
+müəllif: yazı ədəbiyyat peşə insan yaradıcılıq kitab
+açmaq: fəaliyyət qapı giriş
+yanmaq: yanır od isti fəaliyyət
+gövdə: ağac bitki taxta bədən
+aptek: tibb ticarət bina müalicə sağlamlıq
+corab: geyim geyilən parça ayaq isti
+ifa: sənət musiqi səhnə eşidilir
+iri: iri ölçü xassə
+nəhəng: iri xassə güc nağıl
+ətək: geyim geyilən parça qadın dağ
+paytaxt: şəhər dövlət yer coğrafiya
+əhali: insan qrup cəmiyyət xalq dövlət
+gizli: gizli xassə qaranlıq
+diaqnoz: tibb müalicə xəstəlik
+mərmər: daş material bərk tikinti ağ soyuq
+möhkəm: bərk güc xassə
+fırça: alət tük sənət boya
+taksi: nəqliyyat təkər yol şəhər sarı pul
+dirək: taxta metal hündür uzun yol
+ağciyər: orqan bədən nəfəs hava
+pəncə: bədən heyvan yırtıcı ayaq
+biologiya: elm canlı təhsil məktəb təbiət
+qayçı: alət kəsici metal tikiş
+sabun: təmizlik su hamam ətir
+veriliş: rabitə məlumat tamaşa eşidilir
+rayon: yer dövlət coğrafiya idarə
+fırtına: hava külək təbiət fəlakət dəniz güc
+peyk: kosmos göy texnika rabitə uçur
+qida: yeməli qida sağlamlıq süfrə
+zərgər: peşə zinət qızıl metal
+xəmir: yeməli mətbəx bişirilir yumşaq dənli
+ləzzət: dad hiss müsbət yeməli
+əmr: hakimiyyət hərbi rəsmi söz
+fincan: qab süfrə içki mətbəx şüşə
+mürəkkəb: maye yazı rəng xassə
+hərəkət: hərəkət fəaliyyət
+may: mövsüm zaman yaz çiçək təqvim
+tərbiyə: əxlaq ailə uşaq təhsil
+sübh: zaman səhər işıq günəş oyanmaq
+məsələ: sual riyaziyyat fikir
+yanaq: bədən baş qırmızı yumşaq
+pələng: heyvan vəhşi yırtıcı meşə güc
+ədviyyat: yeməli mətbəx dad ətir acı
+sim: metal musiqi uzun incə elektrik
+fakültə: təhsil bina idarə elm
+duyğu: hiss emosiya ruh
+şöhrət: uğur müsbət cəmiyyət
+fevral: mövsüm zaman qış soyuq təqvim
+sikkə: pul metal qədim yuvarlaq maliyyə
+darvaza: qapı giriş metal bina idman
+cənnət: din inanc bağ müsbət ruh
+qasırğa: hava külək fəlakət təbiət güc
+oruc: din ibadət inanc yeməli
+camış: heyvan ot_yeyir kənd süd iri
+maral: heyvan vəhşi ot_yeyir meşə gözəllik
+eynək: görmə şüşə geyilən əşya
+qalın: xassə ölçü iri
+salon: yer bina qonaq
+künc: yer ölçü bina
+metr: ölçü rəqəm uzun
+kəpənək: canlı uçur gözəllik kiçik çiçək yaz
+balta: alət kəsici metal taxta silah
+cəbhə: hərbi döyüş yer təhlükə
+yeni: xassə müsbət gələcək
+palıd: ağac meşə taxta iri bitki
+leysan: yağıntı su hava təbiət yağış
+aprel: mövsüm zaman yaz yağış təqvim
+iyun: mövsüm zaman yay isti təqvim
+cəsur: cəsarət xassə müsbət insan
+doğru: doğru əxlaq müsbət xassə
+kürsü: mebel vəzifə hakimiyyət təhsil
+hissə: sıra ölçü
+sərəncam: sənəd rəsmi hakimiyyət dövlət
+fənər: işıq elektrik gecə əşya
+şahmat: oyun idman ağıl yarış
+istək: hiss arzu ürək
+şərəf: əxlaq hörmət müsbət
+birinci: sıra rəqəm uğur
+mağara: yer dağ daş qaranlıq təbiət
+tacir: ticarət peşə pul insan
+səsvermə: siyasət hakimiyyət cəmiyyət hüquq kağız
+istintaq: hüquq məhkəmə tədqiqat sual
+sınaq: tədqiqat elm yarış təhsil
+mühazirə: təhsil danışılır elm dərs
+orden: mükafat metal hərbi dövlət
+qəzəb: emosiya hiss mənfi
+xətkeş: alət ölçü məktəb uzun
+danışmaq: danışıq fəaliyyət dil eşidilir
+prokuror: peşə hüquq məhkəmə dövlət
+sağ: canlı sağlamlıq yer
+təbrik: söz bayram sevinc müsbət
+döşək: yataq yumşaq mebel yuxu parça
+bomba: silah hərbi təhlükə metal döyüş
+kabinet: otaq idarə iş hakimiyyət
+yuxarı: yer hündür göy
+dekabr: mövsüm zaman qış soyuq qar təqvim
+incəsənət: sənət mədəniyyət yaradıcılıq gözəllik
+dərin: xassə ölçü dəniz
+nöqtə: yazı kiçik yer yuvarlaq
+rəis: rəhbər vəzifə idarə insan
+ilham: yaradıcılıq hiss sənət müsbət
+müqəddəs: din inanc ibadət hörmət
+dayı: qohum ailə kişi insan
+niyyət: fikir plan arzu
+tıxac: yol nəqliyyat şəhər mənfi
+kaman: silah musiqi taxta qədim
+yandırmaq: yanır od isti fəaliyyət
+təbəssüm: emosiya sevinc baş müsbət görmə
+dövr: zaman tarix vaxt
+arx: su kənd əkin
+qəpik: pul metal kiçik maliyyə
+kurs: təhsil dərs maliyyə
+poçt: rabitə yazı bina
+yığıncaq: görüş qrup cəmiyyət danışıq
+müsabiqə: yarış mükafat sənət
+voleybol: idman oyun top yarış
+test: sual tədqiqat təhsil yarış
+molla: din peşə insan ibadət
+yem: heyvan qida kənd dənli
+idmançı: idman insan yarış güc
+diz: bədən ayaq orqan
+şimşək: hava göy işıq elektrik yağış
+məsafə: ölçü uzaq yol
+canlı: canlı təbiət
+qrip: xəstəlik tibb qış temperatur
+duş: su təmizlik hamam
+gil: torpaq material yumşaq sənət
+final: son yarış idman
+inşaat: tikinti inşaat bina iş material
+beşik: körpə yataq ailə yuxu taxta
+ziyarət: din ibadət səyahət
+rütubət: su hava mənfi
+balaca: kiçik uşaq xassə
+köz: od isti yanır qırmızı
+sərkərdə: hərbi rəhbər tarix döyüş
+şahid: hüquq məhkəmə insan görmə
+almaz: daş zinət bərk parlaq qiymətli
+portret: sənət görünüş baş
+vağzal: nəqliyyat bina yol səyahət
+viza: sənəd səyahət rəsmi dövlət
+maliyyə: maliyyə pul iqtisadiyyat
+maye: maye su xassə
+sement: material tikinti inşaat boz
+araba: nəqliyyat təkər kənd taxta qədim
+kasıb: maliyyə mənfi insan
+öskürək: xəstəlik tibb nəfəs
+mesaj: rabitə yazı məlumat
+turş: turş dad xassə
+eşşək: heyvan ot_yeyir kənd nəqliyyat
+matəm: ölüm kədər mərasim qara
+boy: ölçü bədən hündür
+köç: səyahət kənd hərəkət
+pəhriz: sağlamlıq yeməli tibb
+şeytan: din inanc mənfi nağıl ruh
+krem: yumşaq gözəllik dəri şirin
+market: ticarət bina alış
+reportaj: məlumat rabitə yazı
+xala: qohum ailə qadın insan
+efir: rabitə hava eşidilir
+antena: rabitə texnika metal
+kran: su metal tikinti texnika
+səmimi: əxlaq müsbət hiss xassə
+əmi: qohum ailə kişi insan
+bığ: tük baş kişi bədən
+çovğun: hava qar külək qış soyuq
+cizgi: yazı sənət görünüş
+basketbol: idman oyun top yarış
+ekologiya: təbiət elm canlı
+partiya: siyasət qrup hakimiyyət oyun
+nağara: musiqi alət eşidilir taxta dəri
+zədə: yara ağrı tibb idman
+xarici: uzaq coğrafiya dil
+ton: ölçü ağır musiqi
+maddə: kimya elm material hüquq
+əjdaha: nağıl heyvan od iri qorxu
+xilas: müsbət təhlükə müdafiə
+qarın: bədən orqan
+rəy: fikir danışıq yazı
+azarkeş: idman insan sevgi tamaşa
+rabitə: rabitə texnika məlumat
+seçim: fikir siyasət
+savab: din əxlaq müsbət
+ov: heyvan meşə silah fəaliyyət
+aparat: texnika alət
+tez: sürət zaman
+uzaq: uzaq yer ölçü
+elan: məlumat kağız ticarət
+dolma: yeməli bişirilir süfrə mətbəx
+daşqın: su fəlakət təbiət təhlükə
+inkişaf: uğur gələcək müsbət
+not: musiqi yazı oxunur
+şərq: coğrafiya yer günəş
+aşıq: musiqi xalq sənət peşə sevgi
+bağlamaq: fəaliyyət qapı
+örtük: parça saxlama müdafiə
+həll: sual riyaziyyat maye
+əxlaq: əxlaq cəmiyyət insan
+soy: ailə qohum tarix
+mətbuat: yazı kağız məlumat rabitə
+enli: ölçü iri xassə
+tablo: sənət görmə rəng
+oğru: mənfi insan hüquq təhlükə
+çərçivə: taxta əşya sənət
+tək: rəqəm xassə
+mənfəət: maliyyə pul müsbət ticarət
+cücə: quş heyvan kiçik kənd sarı
+yoldaş: insan yaxın sevgi
+boş: xassə
+tövlə: bina kənd heyvan
+uçuş: uçur nəqliyyat səyahət göy
+vaqon: nəqliyyat təkər metal səyahət
+elektron: fizika elektrik texnika kiçik
+şeh: su səhər sərin bitki
+valyuta: pul maliyyə kağız
+sülh: müsbət siyasət dövlət sakit
+məqsəd: plan gələcək hədəf fikir
+dəlil: hüquq məhkəmə fikir
+səlahiyyət: hakimiyyət vəzifə hüquq
+sərgi: sənət tamaşa görmə
+sədr: rəhbər vəzifə hakimiyyət insan
+piyada: yol hərəkət ayaq hərbi
+studiya: sənət musiqi səhnə otaq
+general: hərbi rəhbər vəzifə kişi
+himn: musiqi dövlət vətən oxunur
+xırda: kiçik xassə pul
+şokolad: yeməli şirin süfrə
+çarpayı: mebel yataq yuxu
+dollar: pul maliyyə yaşıl kağız
+etibar: əxlaq hörmət müsbət hiss
+atmaq: fəaliyyət hərəkət güc
+sınıq: yara ağrı mənfi
+dava: döyüş mənfi emosiya
+zurna: musiqi alət eşidilir mərasim
+olimpiada: idman yarış mükafat bilik
+sandıq: taxta saxlama əşya qədim
+yatmaq: yuxu yataq istirahət gecə
+məqalə: yazı kağız məlumat ədəbiyyat
+saman: kənd əkin ot_yeyir sarı
+tutmaq: fəaliyyət toxunur
+dülgər: peşə taxta iş alət
+sol: yer
+müzakirə: danışıq görüş fikir
+çənə: bədən baş
+tərəzi: ölçü alət ticarət
+avadanlıq: texnika alət əşya
+skripka: musiqi alət eşidilir taxta
+kainat: kosmos göy ulduz elm
+konstitusiya: hüquq dövlət sənəd
+ər: ailə kişi qohum
+siyahı: yazı kağız sıra sənəd
+dəzgah: texnika sənaye iş alət
+turizm: səyahət istirahət
+namus: əxlaq hörmət
+yürüş: hərbi döyüş hərəkət
+nur: işıq parlaq müsbət
+zibil: çirk mənfi
+dosent: peşə elm təhsil insan
+element: kimya elm
+infeksiya: xəstəlik tibb təhlükə
+qismət: inanc gələcək
+peyvənd: tibb müalicə müdafiə uşaq
+kitabxana: bina kitab bilik sakit
+cəhənnəm: din inanc od mənfi qorxu
+şir: heyvan vəhşi yırtıcı güc səhra
